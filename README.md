@@ -118,8 +118,8 @@ tracking, and card-data generation diagrams.
 ## Card data
 
 Runtime datasets live in `card-data/<SET>.json`. Raw inputs are intentionally
-excluded from Git. Embedded ratings currently cover BLB, DFT, ECL, FRA, and
-Tarkir: Dragonstorm (TDM).
+excluded from Git. Embedded ratings currently cover BLB, DFT, ECL, FRA,
+Phyrexia: All Will Be One (ONE), and Tarkir: Dragonstorm (TDM).
 
 - `scripts/build_card_win_rates.py` processes official 17Lands public game-data
   CSV files into all-decks and deck-color ratings.
@@ -149,6 +149,11 @@ cards to Arena IDs.
 The FRA ratings use the
 [public Premier Draft game dataset](https://data.17landscapes.com/analysis_data/game_data/game_data_public.FRA.PremierDraft.csv.gz),
 covering September 29 through November 1, 2026.
+
+The [ONE Premier Draft game dataset](https://data.17landscapes.com/analysis_data/game_data/game_data_public.ONE.PremierDraft.csv.gz)
+contains 583,077 games from drafts started February 2–27, 2023. To rebuild
+these ratings, use `--card-expansions ONE KHM NEO SNC DMU` so the four
+returning Praetors are matched to their original Arena IDs.
 
 17Lands does not endorse this project.
 

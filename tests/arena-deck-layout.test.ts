@@ -26,7 +26,7 @@ describe('splitDeckCards', () => {
   });
 
   it('orders color pairs consistently when the dataset reverses their letters', () => {
-    const pairs = ['WU', 'UB', 'BR', 'RG', 'WG', 'WB', 'UR', 'BG', 'WR', 'UG'];
+    const pairs = ['WU', 'UB', 'BR', 'WG', 'WB', 'UR', 'BG', 'RG', 'WR', 'UG'];
     const cards = pairs.map((pair, index) =>
       createCard(
         index,
@@ -97,6 +97,47 @@ describe('reconcileSideboardCounts', () => {
 });
 
 describe('positionMainDeckCards', () => {
+  it('matches the ECL deck rows and their black-green grades in Arena', () => {
+    const pack = new RatingsRepository().ratePack({
+      type: 'pack-received',
+      setCode: 'ECL',
+      packNumber: 1,
+      pickNumber: 13,
+      cardIds: [],
+      pickedCardIds: [
+        98548, 98421, 98579, 98562, 98418, 98316, 98540, 98560, 98495, 98494,
+        98506, 98433,
+      ],
+    });
+
+    const rows = positionMainDeckCards(
+      pack.pickedCards,
+      {},
+      {
+        scale: 1,
+        left: 0,
+        top: 0,
+      },
+    );
+
+    expect(
+      rows.map(({ card }) => [card.name, card.deckRatings?.BG?.grade]),
+    ).toEqual([
+      ['Nameless Inversion', 'B'],
+      ["Morcant's Eyes", 'B+'],
+      ['Crossroads Watcher', 'D'],
+      ["Dawn's Light Archer", 'C'],
+      ['Prideful Feastling', 'C-'],
+      ['Eclipsed Elf', 'A'],
+      ['Gangly Stompling', 'C-'],
+      ['Changeling Wayfinder', 'C-'],
+      ['Dawnhand Eulogist', 'B-'],
+      ['Reaping Willow', 'C'],
+      ['Gathering Stone', 'B'],
+      ['Gloom Ripper', 'A+'],
+    ]);
+  });
+
   it('places a gapless badge column before Arena quantity bubbles', () => {
     const rows = positionMainDeckCards(
       [createCard(1, 'First', 'W', 2), createCard(2, 'Second', 'U', 3)],

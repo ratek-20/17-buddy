@@ -2,6 +2,7 @@ import blbCardRatings from '../../card-data/BLB.json';
 import dftCardRatings from '../../card-data/DFT.json';
 import eclCardRatings from '../../card-data/ECL.json';
 import fraCardRatings from '../../card-data/FRA.json';
+import oneCardRatings from '../../card-data/ONE.json';
 import tdmCardRatings from '../../card-data/TDM.json';
 import type {
   CardRating,
@@ -19,6 +20,7 @@ const RATINGS_BY_SET: Record<string, CardRatingDataset> = {
   DFT: dftCardRatings,
   ECL: eclCardRatings,
   FRA: fraCardRatings,
+  ONE: oneCardRatings,
   TDM: tdmCardRatings,
 };
 

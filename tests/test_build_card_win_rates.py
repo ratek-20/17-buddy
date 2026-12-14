@@ -10,6 +10,7 @@ from scripts.build_card_win_rates import (
     add_unrated_basic_lands,
     build_output,
     collect_stats,
+    collect_stats_by_deck,
     find_card_columns,
     grade_for,
     load_public_card_ids,
@@ -88,6 +89,21 @@ class CsvAggregationTests(unittest.TestCase):
         self.assertEqual(stats["Beta"].games_in_hand, 4)
         self.assertEqual(stats["Beta"].wins_in_hand, 1)
         self.assertEqual(stats["Beta"].win_rate, 0.25)
+
+    def test_collects_deck_ratings_from_older_draft_time_exports(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            path = Path(temporary_directory) / "games.csv"
+            path.write_text(
+                "draft_time,won,main_colors,opening_hand_Alpha,drawn_Alpha\n"
+                "2023-02-15,True,RG,1,1\n"
+                "2023-02-14,False,RG,0,1\n",
+                encoding="utf-8",
+            )
+            result = collect_stats_by_deck(path)
+
+        self.assertEqual(result.time_column, "draft_time")
+        self.assertEqual((result.first_timestamp, result.last_timestamp), ("2023-02-14", "2023-02-15"))
+        self.assertEqual(result.by_deck["RG"]["Alpha"], CardStats(3, 2))
 
     def test_requires_a_drawn_column_for_every_card(self) -> None:
         with self.assertRaisesRegex(ValueError, "drawn_Alpha"):

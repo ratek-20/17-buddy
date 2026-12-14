@@ -2,15 +2,16 @@ import type { RatedCard } from '../model/draft';
 import type { ArenaViewportLayout } from './arena-card-layout';
 
 const MONO_COLOR_ORDER = 'WUBRG';
+// In the picked deck, WB and BG precede RG at the same mana value.
 const MULTICOLOR_ORDER = [
   'WU',
   'UB',
   'BR',
-  'RG',
   'WG',
   'WB',
   'UR',
   'BG',
+  'RG',
   'WR',
   'UG',
 ];

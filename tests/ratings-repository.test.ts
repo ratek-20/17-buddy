@@ -28,6 +28,35 @@ describe('RatingsRepository', () => {
     });
   });
 
+  it('rates Phyrexia: All Will Be One packs and resolves returning Praetors', () => {
+    const repository = new RatingsRepository();
+    const pack = repository.ratePack({
+      type: 'pack-received',
+      setCode: 'ONE',
+      packNumber: 1,
+      pickNumber: 2,
+      cardIds: [83710, 82159, 83967],
+      pickedCardIds: [83864],
+    });
+
+    expect(pack.cards).toMatchObject([
+      {
+        name: 'Elesh Norn, Mother of Machines',
+        grade: 'A',
+        manaCost: '{4}{W}',
+      },
+      { name: 'Sheoldred, the Apocalypse', rarity: 'mythic' },
+      { name: 'Plains', grade: null, isLand: true },
+    ]);
+    expect(pack.availableDecks).toContain('RG');
+    expect(pack.pickedCards).toMatchObject([
+      {
+        name: 'Contagious Vorrac',
+        deckRatings: { RG: { gihwr: 0.62, grade: 'B+' } },
+      },
+    ]);
+  });
+
   it('rates Tarkir: Dragonstorm packs including Special Guests and basic lands', () => {
     const embeddedRepository = new RatingsRepository();
 

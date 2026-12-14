@@ -62,8 +62,9 @@ class CollectedStats:
     overall: dict[str, CardStats]
     by_deck: dict[str, dict[str, CardStats]]
     row_count: int
-    first_game_time: str
-    last_game_time: str
+    time_column: str
+    first_timestamp: str
+    last_timestamp: str
 
 
 def parse_args() -> argparse.Namespace:
@@ -83,7 +84,8 @@ def parse_args() -> argparse.Namespace:
         nargs="+",
         required=True,
         help=(
-            "Expansion codes to use for Arena IDs in priority order, "
+            "Draft expansion (including its basic lands), followed by any "
+            "fallback expansions for booster card IDs in priority order, "
             "for example ECL SPG"
         ),
     )
@@ -347,9 +349,10 @@ def _collect_stats(csv_path: Path, include_deck_stats: bool) -> CollectedStats:
             raise ValueError(f"CSV is empty: {csv_path}") from error
 
         column_indexes = {column: index for index, column in enumerate(header)}
+        time_column = "game_time" if "game_time" in column_indexes else "draft_time"
         try:
             won_index = column_indexes["won"]
-            game_time_index = column_indexes["game_time"]
+            time_index = column_indexes[time_column]
         except KeyError as error:
             raise ValueError(f"Missing required column {error.args[0]!r}") from error
 
@@ -364,15 +367,15 @@ def _collect_stats(csv_path: Path, include_deck_stats: bool) -> CollectedStats:
 
         stats_by_deck: dict[str, dict[str, CardStats]] = {}
         row_count = 0
-        first_game_time = ""
-        last_game_time = ""
+        first_timestamp = ""
+        last_timestamp = ""
 
         for row_count, row in enumerate(reader, start=1):
-            game_time = row[game_time_index]
-            if not first_game_time or game_time < first_game_time:
-                first_game_time = game_time
-            if game_time > last_game_time:
-                last_game_time = game_time
+            timestamp = row[time_index]
+            if not first_timestamp or timestamp < first_timestamp:
+                first_timestamp = timestamp
+            if timestamp > last_timestamp:
+                last_timestamp = timestamp
 
             won = row[won_index] == "True"
             deck_stats = None
@@ -405,8 +408,9 @@ def _collect_stats(csv_path: Path, include_deck_stats: bool) -> CollectedStats:
         overall=stats,
         by_deck=stats_by_deck,
         row_count=row_count,
-        first_game_time=first_game_time,
-        last_game_time=last_game_time,
+        time_column=time_column,
+        first_timestamp=first_timestamp,
+        last_timestamp=last_timestamp,
     )
 
 
@@ -415,8 +419,8 @@ def collect_stats(csv_path: Path) -> tuple[dict[str, CardStats], int, str, str]:
     return (
         collected.overall,
         collected.row_count,
-        collected.first_game_time,
-        collected.last_game_time,
+        collected.first_timestamp,
+        collected.last_timestamp,
     )
 
 
@@ -546,7 +550,7 @@ def main() -> None:
         args.card_list_path, args.card_expansions
     )
     basic_lands = load_public_basic_lands(
-        args.card_list_path, args.card_expansions
+        args.card_list_path, args.card_expansions[:1]
     )
 
     basic_land_names = {card.name for card in basic_lands}
@@ -574,8 +578,8 @@ def main() -> None:
 
     rated_count = sum(card["gihwr"] is not None for card in output.values())
     print(
-        f"Processed {collected.row_count:,} games from "
-        f"{collected.first_game_time} through {collected.last_game_time}"
+        f"Processed {collected.row_count:,} games by {collected.time_column} from "
+        f"{collected.first_timestamp} through {collected.last_timestamp}"
     )
     print(
         f"Wrote {len(output)} cards ({rated_count} rated, "

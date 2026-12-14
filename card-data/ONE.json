@@ -1,0 +1,7597 @@
+{
+  "75246": {
+    "name": "Vorinclex, Monstrous Raider",
+    "gihwr": 0.613,
+    "grade": "A-",
+    "rarity": "mythic",
+    "color": "G",
+    "manaValue": 6,
+    "isLand": false,
+    "deckRatings": {
+      "RG": {
+        "gihwr": 0.619,
+        "grade": "B+"
+      }
+    },
+    "manaCost": "{4}{G}{G}"
+  },
+  "79483": {
+    "name": "Jin-Gitaxias, Progress Tyrant",
+    "gihwr": 0.539,
+    "grade": "C",
+    "rarity": "mythic",
+    "color": "U",
+    "manaValue": 7,
+    "isLand": false,
+    "manaCost": "{5}{U}{U}"
+  },
+  "80280": {
+    "name": "Urabrask, Heretic Praetor",
+    "gihwr": 0.596,
+    "grade": "B+",
+    "rarity": "mythic",
+    "color": "R",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "WR": {
+        "gihwr": 0.595,
+        "grade": "B"
+      },
+      "RG": {
+        "gihwr": 0.603,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{3}{R}{R}"
+  },
+  "82159": {
+    "name": "Sheoldred, the Apocalypse",
+    "gihwr": 0.655,
+    "grade": "A+",
+    "rarity": "mythic",
+    "color": "B",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.66,
+        "grade": "A+"
+      }
+    },
+    "manaCost": "{2}{B}{B}"
+  },
+  "83701": {
+    "name": "Against All Odds",
+    "gihwr": 0.527,
+    "grade": "C-",
+    "rarity": "uncommon",
+    "color": "W",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.538,
+        "grade": "C"
+      },
+      "WB": {
+        "gihwr": 0.49,
+        "grade": "D-"
+      },
+      "WR": {
+        "gihwr": 0.553,
+        "grade": "C-"
+      },
+      "WG": {
+        "gihwr": 0.494,
+        "grade": "D-"
+      }
+    },
+    "manaCost": "{3}{W}"
+  },
+  "83702": {
+    "name": "Annex Sentry",
+    "gihwr": 0.628,
+    "grade": "A",
+    "rarity": "uncommon",
+    "color": "W",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.702,
+        "grade": "A+"
+      },
+      "WU": {
+        "gihwr": 0.627,
+        "grade": "A+"
+      },
+      "WB": {
+        "gihwr": 0.636,
+        "grade": "A"
+      },
+      "WR": {
+        "gihwr": 0.632,
+        "grade": "A"
+      },
+      "WG": {
+        "gihwr": 0.63,
+        "grade": "A"
+      },
+      "WBG": {
+        "gihwr": 0.558,
+        "grade": "A+"
+      }
+    },
+    "manaCost": "{2}{W}"
+  },
+  "83703": {
+    "name": "Apostle of Invasion",
+    "gihwr": 0.523,
+    "grade": "C-",
+    "rarity": "uncommon",
+    "color": "W",
+    "manaValue": 6,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.486,
+        "grade": "D-"
+      },
+      "WB": {
+        "gihwr": 0.532,
+        "grade": "C-"
+      },
+      "WR": {
+        "gihwr": 0.539,
+        "grade": "D+"
+      },
+      "WG": {
+        "gihwr": 0.521,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{4}{W}{W}"
+  },
+  "83704": {
+    "name": "Basilica Shepherd",
+    "gihwr": 0.582,
+    "grade": "B",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.591,
+        "grade": "C"
+      },
+      "WU": {
+        "gihwr": 0.581,
+        "grade": "B"
+      },
+      "WB": {
+        "gihwr": 0.582,
+        "grade": "B-"
+      },
+      "WR": {
+        "gihwr": 0.592,
+        "grade": "B-"
+      },
+      "WG": {
+        "gihwr": 0.579,
+        "grade": "B-"
+      },
+      "WBG": {
+        "gihwr": 0.509,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{3}{W}{W}"
+  },
+  "83705": {
+    "name": "Bladed Ambassador",
+    "gihwr": 0.582,
+    "grade": "B",
+    "rarity": "uncommon",
+    "color": "W",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.62,
+        "grade": "B"
+      },
+      "WU": {
+        "gihwr": 0.581,
+        "grade": "B"
+      },
+      "WB": {
+        "gihwr": 0.583,
+        "grade": "B-"
+      },
+      "WR": {
+        "gihwr": 0.59,
+        "grade": "B-"
+      },
+      "WG": {
+        "gihwr": 0.567,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{1}{W}"
+  },
+  "83706": {
+    "name": "Charge of the Mites",
+    "gihwr": 0.547,
+    "grade": "C",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.566,
+        "grade": "C-"
+      },
+      "WU": {
+        "gihwr": 0.539,
+        "grade": "C"
+      },
+      "WB": {
+        "gihwr": 0.564,
+        "grade": "C+"
+      },
+      "WR": {
+        "gihwr": 0.548,
+        "grade": "C-"
+      },
+      "WG": {
+        "gihwr": 0.536,
+        "grade": "C-"
+      },
+      "WBG": {
+        "gihwr": 0.533,
+        "grade": "B+"
+      }
+    },
+    "manaCost": "{2}{W}"
+  },
+  "83707": {
+    "name": "Compleat Devotion",
+    "gihwr": 0.56,
+    "grade": "C+",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.606,
+        "grade": "C+"
+      },
+      "WU": {
+        "gihwr": 0.556,
+        "grade": "C+"
+      },
+      "WB": {
+        "gihwr": 0.566,
+        "grade": "C+"
+      },
+      "WR": {
+        "gihwr": 0.55,
+        "grade": "C-"
+      },
+      "WG": {
+        "gihwr": 0.558,
+        "grade": "C+"
+      },
+      "WBG": {
+        "gihwr": 0.501,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{1}{W}"
+  },
+  "83708": {
+    "name": "Crawling Chorus",
+    "gihwr": 0.58,
+    "grade": "B",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.635,
+        "grade": "B+"
+      },
+      "WU": {
+        "gihwr": 0.556,
+        "grade": "C+"
+      },
+      "WB": {
+        "gihwr": 0.602,
+        "grade": "B+"
+      },
+      "WR": {
+        "gihwr": 0.565,
+        "grade": "C"
+      },
+      "WG": {
+        "gihwr": 0.568,
+        "grade": "B-"
+      },
+      "WBG": {
+        "gihwr": 0.537,
+        "grade": "A-"
+      }
+    },
+    "manaCost": "{W}"
+  },
+  "83709": {
+    "name": "Duelist of Deep Faith",
+    "gihwr": 0.555,
+    "grade": "C+",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.557,
+        "grade": "D+"
+      },
+      "WU": {
+        "gihwr": 0.53,
+        "grade": "C-"
+      },
+      "WB": {
+        "gihwr": 0.567,
+        "grade": "C+"
+      },
+      "WR": {
+        "gihwr": 0.559,
+        "grade": "C"
+      },
+      "WG": {
+        "gihwr": 0.549,
+        "grade": "C"
+      },
+      "WBG": {
+        "gihwr": 0.488,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{1}{W}"
+  },
+  "83710": {
+    "name": "Elesh Norn, Mother of Machines",
+    "gihwr": 0.623,
+    "grade": "A",
+    "rarity": "mythic",
+    "color": "W",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.655,
+        "grade": "A+"
+      },
+      "WB": {
+        "gihwr": 0.597,
+        "grade": "B"
+      },
+      "WR": {
+        "gihwr": 0.644,
+        "grade": "A+"
+      },
+      "WG": {
+        "gihwr": 0.616,
+        "grade": "A-"
+      }
+    },
+    "manaCost": "{4}{W}"
+  },
+  "83711": {
+    "name": "The Eternal Wanderer",
+    "gihwr": 0.647,
+    "grade": "A+",
+    "rarity": "rare",
+    "color": "W",
+    "manaValue": 6,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.648,
+        "grade": "A+"
+      },
+      "WB": {
+        "gihwr": 0.665,
+        "grade": "A+"
+      },
+      "WR": {
+        "gihwr": 0.646,
+        "grade": "A+"
+      },
+      "WG": {
+        "gihwr": 0.666,
+        "grade": "A+"
+      }
+    },
+    "manaCost": "{4}{W}{W}"
+  },
+  "83712": {
+    "name": "Flensing Raptor",
+    "gihwr": 0.571,
+    "grade": "B-",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.594,
+        "grade": "C+"
+      },
+      "WU": {
+        "gihwr": 0.545,
+        "grade": "C"
+      },
+      "WB": {
+        "gihwr": 0.584,
+        "grade": "B-"
+      },
+      "WR": {
+        "gihwr": 0.559,
+        "grade": "C"
+      },
+      "WG": {
+        "gihwr": 0.576,
+        "grade": "B-"
+      },
+      "WBG": {
+        "gihwr": 0.489,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{2}{W}"
+  },
+  "83713": {
+    "name": "Goldwarden's Helm",
+    "gihwr": 0.528,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.534,
+        "grade": "D-"
+      },
+      "WU": {
+        "gihwr": 0.513,
+        "grade": "D+"
+      },
+      "WB": {
+        "gihwr": 0.506,
+        "grade": "D"
+      },
+      "WR": {
+        "gihwr": 0.543,
+        "grade": "D+"
+      },
+      "WG": {
+        "gihwr": 0.512,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{2}{W}"
+  },
+  "83714": {
+    "name": "Hexgold Hoverwings",
+    "gihwr": 0.593,
+    "grade": "B+",
+    "rarity": "uncommon",
+    "color": "W",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.605,
+        "grade": "C+"
+      },
+      "WU": {
+        "gihwr": 0.577,
+        "grade": "B"
+      },
+      "WB": {
+        "gihwr": 0.56,
+        "grade": "C+"
+      },
+      "WR": {
+        "gihwr": 0.618,
+        "grade": "B+"
+      },
+      "WG": {
+        "gihwr": 0.581,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{3}{W}"
+  },
+  "83715": {
+    "name": "Incisor Glider",
+    "gihwr": 0.557,
+    "grade": "C+",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.603,
+        "grade": "C+"
+      },
+      "WU": {
+        "gihwr": 0.554,
+        "grade": "C+"
+      },
+      "WB": {
+        "gihwr": 0.559,
+        "grade": "C+"
+      },
+      "WR": {
+        "gihwr": 0.565,
+        "grade": "C"
+      },
+      "WG": {
+        "gihwr": 0.549,
+        "grade": "C"
+      },
+      "WBG": {
+        "gihwr": 0.504,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{1}{W}"
+  },
+  "83716": {
+    "name": "Indoctrination Attendant",
+    "gihwr": 0.576,
+    "grade": "B-",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.576,
+        "grade": "C-"
+      },
+      "WU": {
+        "gihwr": 0.562,
+        "grade": "B-"
+      },
+      "WB": {
+        "gihwr": 0.579,
+        "grade": "B-"
+      },
+      "WR": {
+        "gihwr": 0.592,
+        "grade": "B-"
+      },
+      "WG": {
+        "gihwr": 0.57,
+        "grade": "B-"
+      },
+      "WBG": {
+        "gihwr": 0.514,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{3}{W}"
+  },
+  "83717": {
+    "name": "Infested Fleshcutter",
+    "gihwr": 0.513,
+    "grade": "D+",
+    "rarity": "uncommon",
+    "color": "W",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.527,
+        "grade": "C-"
+      },
+      "WB": {
+        "gihwr": 0.498,
+        "grade": "D-"
+      },
+      "WR": {
+        "gihwr": 0.536,
+        "grade": "D+"
+      },
+      "WG": {
+        "gihwr": 0.495,
+        "grade": "D-"
+      }
+    },
+    "manaCost": "{1}{W}"
+  },
+  "83718": {
+    "name": "Jawbone Duelist",
+    "gihwr": 0.562,
+    "grade": "C+",
+    "rarity": "uncommon",
+    "color": "W",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.62,
+        "grade": "B"
+      },
+      "WU": {
+        "gihwr": 0.526,
+        "grade": "C-"
+      },
+      "WB": {
+        "gihwr": 0.576,
+        "grade": "B-"
+      },
+      "WR": {
+        "gihwr": 0.561,
+        "grade": "C"
+      },
+      "WG": {
+        "gihwr": 0.557,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{1}{W}"
+  },
+  "83719": {
+    "name": "Kemba, Kha Enduring",
+    "gihwr": 0.577,
+    "grade": "B-",
+    "rarity": "rare",
+    "color": "W",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.556,
+        "grade": "C+"
+      },
+      "WB": {
+        "gihwr": 0.534,
+        "grade": "C-"
+      },
+      "WR": {
+        "gihwr": 0.61,
+        "grade": "B+"
+      },
+      "WG": {
+        "gihwr": 0.528,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{1}{W}"
+  },
+  "83720": {
+    "name": "Leonin Lightbringer",
+    "gihwr": 0.524,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.511,
+        "grade": "F"
+      },
+      "WU": {
+        "gihwr": 0.498,
+        "grade": "D"
+      },
+      "WB": {
+        "gihwr": 0.493,
+        "grade": "D-"
+      },
+      "WR": {
+        "gihwr": 0.534,
+        "grade": "D+"
+      },
+      "WG": {
+        "gihwr": 0.494,
+        "grade": "D-"
+      }
+    },
+    "manaCost": "{2}{W}"
+  },
+  "83721": {
+    "name": "Mandible Justiciar",
+    "gihwr": 0.558,
+    "grade": "C+",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.565,
+        "grade": "C-"
+      },
+      "WU": {
+        "gihwr": 0.574,
+        "grade": "B"
+      },
+      "WB": {
+        "gihwr": 0.536,
+        "grade": "C-"
+      },
+      "WR": {
+        "gihwr": 0.564,
+        "grade": "C"
+      },
+      "WG": {
+        "gihwr": 0.522,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{1}{W}"
+  },
+  "83722": {
+    "name": "Mirran Bardiche",
+    "gihwr": 0.537,
+    "grade": "C",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.558,
+        "grade": "D+"
+      },
+      "WU": {
+        "gihwr": 0.526,
+        "grade": "C-"
+      },
+      "WB": {
+        "gihwr": 0.52,
+        "grade": "D+"
+      },
+      "WR": {
+        "gihwr": 0.546,
+        "grade": "C-"
+      },
+      "WG": {
+        "gihwr": 0.535,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{4}{W}"
+  },
+  "83723": {
+    "name": "Mondrak, Glory Dominus",
+    "gihwr": 0.549,
+    "grade": "C",
+    "rarity": "mythic",
+    "color": "W",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.552,
+        "grade": "C+"
+      },
+      "WB": {
+        "gihwr": 0.52,
+        "grade": "D+"
+      },
+      "WR": {
+        "gihwr": 0.581,
+        "grade": "C+"
+      },
+      "WG": {
+        "gihwr": 0.529,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{2}{W}{W}"
+  },
+  "83724": {
+    "name": "Norn's Wellspring",
+    "gihwr": 0.483,
+    "grade": "D-",
+    "rarity": "rare",
+    "color": "W",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.484,
+        "grade": "D-"
+      },
+      "WB": {
+        "gihwr": 0.492,
+        "grade": "D-"
+      },
+      "WR": {
+        "gihwr": 0.484,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{1}{W}"
+  },
+  "83725": {
+    "name": "Orthodoxy Enforcer",
+    "gihwr": 0.511,
+    "grade": "D+",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.505,
+        "grade": "F"
+      },
+      "WU": {
+        "gihwr": 0.512,
+        "grade": "D+"
+      },
+      "WB": {
+        "gihwr": 0.481,
+        "grade": "F"
+      },
+      "WR": {
+        "gihwr": 0.527,
+        "grade": "D"
+      },
+      "WG": {
+        "gihwr": 0.483,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{3}{W}"
+  },
+  "83726": {
+    "name": "Ossification",
+    "gihwr": 0.593,
+    "grade": "B+",
+    "rarity": "uncommon",
+    "color": "W",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.652,
+        "grade": "A-"
+      },
+      "WU": {
+        "gihwr": 0.572,
+        "grade": "B-"
+      },
+      "WB": {
+        "gihwr": 0.596,
+        "grade": "B"
+      },
+      "WR": {
+        "gihwr": 0.61,
+        "grade": "B+"
+      },
+      "WG": {
+        "gihwr": 0.592,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{1}{W}"
+  },
+  "83727": {
+    "name": "Phyrexian Vindicator",
+    "gihwr": 0.586,
+    "grade": "B",
+    "rarity": "mythic",
+    "color": "W",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.565,
+        "grade": "C+"
+      },
+      "WR": {
+        "gihwr": 0.564,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{W}{W}{W}{W}"
+  },
+  "83728": {
+    "name": "Planar Disruption",
+    "gihwr": 0.574,
+    "grade": "B-",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.615,
+        "grade": "B-"
+      },
+      "WU": {
+        "gihwr": 0.563,
+        "grade": "B-"
+      },
+      "WB": {
+        "gihwr": 0.576,
+        "grade": "B-"
+      },
+      "WR": {
+        "gihwr": 0.589,
+        "grade": "B-"
+      },
+      "WG": {
+        "gihwr": 0.569,
+        "grade": "B-"
+      },
+      "WBG": {
+        "gihwr": 0.505,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{1}{W}"
+  },
+  "83729": {
+    "name": "Plated Onslaught",
+    "gihwr": 0.549,
+    "grade": "C",
+    "rarity": "uncommon",
+    "color": "W",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.54,
+        "grade": "C"
+      },
+      "WB": {
+        "gihwr": 0.504,
+        "grade": "D"
+      },
+      "WR": {
+        "gihwr": 0.567,
+        "grade": "C"
+      },
+      "WG": {
+        "gihwr": 0.55,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{3}{W}{W}"
+  },
+  "83730": {
+    "name": "Porcelain Zealot",
+    "gihwr": 0.558,
+    "grade": "C+",
+    "rarity": "uncommon",
+    "color": "W",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.576,
+        "grade": "C-"
+      },
+      "WU": {
+        "gihwr": 0.529,
+        "grade": "C-"
+      },
+      "WB": {
+        "gihwr": 0.566,
+        "grade": "C+"
+      },
+      "WR": {
+        "gihwr": 0.578,
+        "grade": "C+"
+      },
+      "WG": {
+        "gihwr": 0.551,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{3}{W}"
+  },
+  "83731": {
+    "name": "Resistance Reunited",
+    "gihwr": 0.524,
+    "grade": "C-",
+    "rarity": "uncommon",
+    "color": "W",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.438,
+        "grade": "F"
+      },
+      "WR": {
+        "gihwr": 0.535,
+        "grade": "D+"
+      },
+      "WG": {
+        "gihwr": 0.492,
+        "grade": "D-"
+      }
+    },
+    "manaCost": "{1}{W}"
+  },
+  "83732": {
+    "name": "Sinew Dancer",
+    "gihwr": 0.544,
+    "grade": "C",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.572,
+        "grade": "C-"
+      },
+      "WU": {
+        "gihwr": 0.523,
+        "grade": "C-"
+      },
+      "WB": {
+        "gihwr": 0.546,
+        "grade": "C"
+      },
+      "WR": {
+        "gihwr": 0.54,
+        "grade": "D+"
+      },
+      "WG": {
+        "gihwr": 0.549,
+        "grade": "C"
+      },
+      "WBG": {
+        "gihwr": 0.499,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{W}"
+  },
+  "83733": {
+    "name": "Skrelv, Defector Mite",
+    "gihwr": 0.575,
+    "grade": "B-",
+    "rarity": "rare",
+    "color": "W",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.587,
+        "grade": "B+"
+      },
+      "WB": {
+        "gihwr": 0.593,
+        "grade": "B"
+      },
+      "WR": {
+        "gihwr": 0.556,
+        "grade": "C-"
+      },
+      "WG": {
+        "gihwr": 0.584,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{W}"
+  },
+  "83734": {
+    "name": "Skrelv's Hive",
+    "gihwr": 0.574,
+    "grade": "B-",
+    "rarity": "rare",
+    "color": "W",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.547,
+        "grade": "C+"
+      },
+      "WB": {
+        "gihwr": 0.608,
+        "grade": "B+"
+      },
+      "WR": {
+        "gihwr": 0.556,
+        "grade": "C-"
+      },
+      "WG": {
+        "gihwr": 0.586,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{1}{W}"
+  },
+  "83735": {
+    "name": "Swooping Lookout",
+    "gihwr": 0.58,
+    "grade": "B",
+    "rarity": "uncommon",
+    "color": "W",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.587,
+        "grade": "B+"
+      },
+      "WB": {
+        "gihwr": 0.557,
+        "grade": "C"
+      },
+      "WR": {
+        "gihwr": 0.593,
+        "grade": "B-"
+      },
+      "WG": {
+        "gihwr": 0.554,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{W}"
+  },
+  "83736": {
+    "name": "Vanish into Eternity",
+    "gihwr": 0.505,
+    "grade": "D",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.508,
+        "grade": "D+"
+      },
+      "WB": {
+        "gihwr": 0.514,
+        "grade": "D"
+      },
+      "WR": {
+        "gihwr": 0.513,
+        "grade": "D-"
+      },
+      "WG": {
+        "gihwr": 0.495,
+        "grade": "D-"
+      }
+    },
+    "manaCost": "{2}{W}"
+  },
+  "83737": {
+    "name": "Veil of Assimilation",
+    "gihwr": 0.479,
+    "grade": "F",
+    "rarity": "uncommon",
+    "color": "W",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.498,
+        "grade": "D"
+      },
+      "WR": {
+        "gihwr": 0.451,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{1}{W}"
+  },
+  "83738": {
+    "name": "White Sun's Twilight",
+    "gihwr": 0.636,
+    "grade": "A+",
+    "rarity": "rare",
+    "color": "W",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.661,
+        "grade": "A+"
+      },
+      "WB": {
+        "gihwr": 0.639,
+        "grade": "A"
+      },
+      "WR": {
+        "gihwr": 0.616,
+        "grade": "B+"
+      },
+      "WG": {
+        "gihwr": 0.651,
+        "grade": "A+"
+      }
+    },
+    "manaCost": "{X}{W}{W}"
+  },
+  "83739": {
+    "name": "Zealot's Conviction",
+    "gihwr": 0.542,
+    "grade": "C",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.589,
+        "grade": "C"
+      },
+      "WU": {
+        "gihwr": 0.513,
+        "grade": "D+"
+      },
+      "WB": {
+        "gihwr": 0.545,
+        "grade": "C"
+      },
+      "WR": {
+        "gihwr": 0.533,
+        "grade": "D+"
+      },
+      "WG": {
+        "gihwr": 0.545,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{W}"
+  },
+  "83740": {
+    "name": "Aspirant's Ascent",
+    "gihwr": 0.485,
+    "grade": "D-",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.501,
+        "grade": "D"
+      },
+      "UB": {
+        "gihwr": 0.468,
+        "grade": "D-"
+      },
+      "UR": {
+        "gihwr": 0.491,
+        "grade": "D"
+      },
+      "UG": {
+        "gihwr": 0.484,
+        "grade": "D-"
+      }
+    },
+    "manaCost": "{U}"
+  },
+  "83741": {
+    "name": "Atmosphere Surgeon",
+    "gihwr": 0.499,
+    "grade": "D",
+    "rarity": "uncommon",
+    "color": "U",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.495,
+        "grade": "D"
+      },
+      "UB": {
+        "gihwr": 0.47,
+        "grade": "D-"
+      },
+      "UR": {
+        "gihwr": 0.516,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.511,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{1}{U}"
+  },
+  "83742": {
+    "name": "Blade of Shared Souls",
+    "gihwr": 0.52,
+    "grade": "D+",
+    "rarity": "rare",
+    "color": "U",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.56,
+        "grade": "C+"
+      },
+      "UB": {
+        "gihwr": 0.475,
+        "grade": "D-"
+      },
+      "UR": {
+        "gihwr": 0.519,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.53,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{2}{U}"
+  },
+  "83743": {
+    "name": "Blue Sun's Twilight",
+    "gihwr": 0.611,
+    "grade": "A-",
+    "rarity": "rare",
+    "color": "U",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.62,
+        "grade": "A"
+      },
+      "UB": {
+        "gihwr": 0.612,
+        "grade": "A+"
+      },
+      "UR": {
+        "gihwr": 0.607,
+        "grade": "A+"
+      },
+      "UG": {
+        "gihwr": 0.627,
+        "grade": "A+"
+      }
+    },
+    "manaCost": "{X}{U}{U}"
+  },
+  "83744": {
+    "name": "Bring the Ending",
+    "gihwr": 0.526,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.528,
+        "grade": "B-"
+      },
+      "WU": {
+        "gihwr": 0.532,
+        "grade": "C-"
+      },
+      "UB": {
+        "gihwr": 0.53,
+        "grade": "C+"
+      },
+      "UR": {
+        "gihwr": 0.513,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.531,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{1}{U}"
+  },
+  "83745": {
+    "name": "Chrome Prowler",
+    "gihwr": 0.544,
+    "grade": "C",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.527,
+        "grade": "B-"
+      },
+      "WU": {
+        "gihwr": 0.566,
+        "grade": "B-"
+      },
+      "UB": {
+        "gihwr": 0.521,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.521,
+        "grade": "C"
+      },
+      "UG": {
+        "gihwr": 0.544,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{2}{U}"
+  },
+  "83746": {
+    "name": "Distorted Curiosity",
+    "gihwr": 0.52,
+    "grade": "D+",
+    "rarity": "uncommon",
+    "color": "U",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.512,
+        "grade": "D+"
+      },
+      "UB": {
+        "gihwr": 0.541,
+        "grade": "B-"
+      },
+      "UR": {
+        "gihwr": 0.505,
+        "grade": "D+"
+      },
+      "UG": {
+        "gihwr": 0.511,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{2}{U}"
+  },
+  "83747": {
+    "name": "Encroaching Mycosynth",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "rare",
+    "color": "U",
+    "manaValue": 4,
+    "isLand": false,
+    "manaCost": "{3}{U}"
+  },
+  "83748": {
+    "name": "Escaped Experiment",
+    "gihwr": 0.509,
+    "grade": "D+",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.461,
+        "grade": "F"
+      },
+      "WU": {
+        "gihwr": 0.527,
+        "grade": "C-"
+      },
+      "UB": {
+        "gihwr": 0.474,
+        "grade": "D-"
+      },
+      "UR": {
+        "gihwr": 0.488,
+        "grade": "D"
+      },
+      "UG": {
+        "gihwr": 0.471,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{1}{U}"
+  },
+  "83749": {
+    "name": "Experimental Augury",
+    "gihwr": 0.537,
+    "grade": "C",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.497,
+        "grade": "C-"
+      },
+      "WU": {
+        "gihwr": 0.526,
+        "grade": "C-"
+      },
+      "UB": {
+        "gihwr": 0.553,
+        "grade": "B"
+      },
+      "UR": {
+        "gihwr": 0.54,
+        "grade": "C+"
+      },
+      "UG": {
+        "gihwr": 0.531,
+        "grade": "C+"
+      },
+      "UBG": {
+        "gihwr": 0.497,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{1}{U}"
+  },
+  "83750": {
+    "name": "Eye of Malcator",
+    "gihwr": 0.535,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.51,
+        "grade": "C"
+      },
+      "WU": {
+        "gihwr": 0.556,
+        "grade": "C+"
+      },
+      "UB": {
+        "gihwr": 0.49,
+        "grade": "D"
+      },
+      "UR": {
+        "gihwr": 0.483,
+        "grade": "D-"
+      },
+      "UG": {
+        "gihwr": 0.492,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{2}{U}"
+  },
+  "83751": {
+    "name": "Font of Progress",
+    "gihwr": 0.404,
+    "grade": "F",
+    "rarity": "uncommon",
+    "color": "U",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "UR": {
+        "gihwr": 0.417,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{U}"
+  },
+  "83752": {
+    "name": "Gitaxian Anatomist",
+    "gihwr": 0.476,
+    "grade": "F",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.478,
+        "grade": "F"
+      },
+      "UB": {
+        "gihwr": 0.487,
+        "grade": "D"
+      },
+      "UR": {
+        "gihwr": 0.478,
+        "grade": "D-"
+      },
+      "UG": {
+        "gihwr": 0.47,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{3}{U}"
+  },
+  "83753": {
+    "name": "Gitaxian Raptor",
+    "gihwr": 0.549,
+    "grade": "C",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.517,
+        "grade": "C+"
+      },
+      "WU": {
+        "gihwr": 0.544,
+        "grade": "C"
+      },
+      "UB": {
+        "gihwr": 0.55,
+        "grade": "B-"
+      },
+      "UR": {
+        "gihwr": 0.555,
+        "grade": "B-"
+      },
+      "UG": {
+        "gihwr": 0.556,
+        "grade": "B"
+      },
+      "UBG": {
+        "gihwr": 0.483,
+        "grade": "D+"
+      },
+      "URG": {
+        "gihwr": 0.499,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{2}{U}"
+  },
+  "83754": {
+    "name": "Glistener Seer",
+    "gihwr": 0.51,
+    "grade": "D+",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.477,
+        "grade": "D"
+      },
+      "WU": {
+        "gihwr": 0.507,
+        "grade": "D"
+      },
+      "UB": {
+        "gihwr": 0.513,
+        "grade": "C-"
+      },
+      "UR": {
+        "gihwr": 0.513,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.514,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{U}"
+  },
+  "83755": {
+    "name": "Ichor Synthesizer",
+    "gihwr": 0.514,
+    "grade": "D+",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.499,
+        "grade": "C-"
+      },
+      "WU": {
+        "gihwr": 0.503,
+        "grade": "D"
+      },
+      "UB": {
+        "gihwr": 0.513,
+        "grade": "C-"
+      },
+      "UR": {
+        "gihwr": 0.527,
+        "grade": "C"
+      },
+      "UG": {
+        "gihwr": 0.51,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{1}{U}"
+  },
+  "83756": {
+    "name": "Ichormoon Gauntlet",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "mythic",
+    "color": "U",
+    "manaValue": 3,
+    "isLand": false,
+    "manaCost": "{2}{U}"
+  },
+  "83757": {
+    "name": "Jace, the Perfected Mind",
+    "gihwr": 0.592,
+    "grade": "B+",
+    "rarity": "mythic",
+    "color": "U",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.605,
+        "grade": "A-"
+      },
+      "UB": {
+        "gihwr": 0.603,
+        "grade": "A+"
+      },
+      "UR": {
+        "gihwr": 0.607,
+        "grade": "A+"
+      },
+      "UG": {
+        "gihwr": 0.61,
+        "grade": "A+"
+      }
+    },
+    "manaCost": "{2}{U}{U/P}"
+  },
+  "83758": {
+    "name": "Malcator's Watcher",
+    "gihwr": 0.544,
+    "grade": "C",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.539,
+        "grade": "B+"
+      },
+      "WU": {
+        "gihwr": 0.561,
+        "grade": "B-"
+      },
+      "UB": {
+        "gihwr": 0.538,
+        "grade": "C+"
+      },
+      "UR": {
+        "gihwr": 0.53,
+        "grade": "C"
+      },
+      "UG": {
+        "gihwr": 0.523,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{1}{U}"
+  },
+  "83759": {
+    "name": "Meldweb Curator",
+    "gihwr": 0.493,
+    "grade": "D-",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.475,
+        "grade": "F"
+      },
+      "UB": {
+        "gihwr": 0.496,
+        "grade": "D+"
+      },
+      "UR": {
+        "gihwr": 0.498,
+        "grade": "D+"
+      },
+      "UG": {
+        "gihwr": 0.5,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{3}{U}"
+  },
+  "83760": {
+    "name": "Meldweb Strider",
+    "gihwr": 0.505,
+    "grade": "D",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.52,
+        "grade": "D+"
+      },
+      "UB": {
+        "gihwr": 0.474,
+        "grade": "D-"
+      },
+      "UR": {
+        "gihwr": 0.505,
+        "grade": "D+"
+      },
+      "UG": {
+        "gihwr": 0.515,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{4}{U}"
+  },
+  "83761": {
+    "name": "Mercurial Spelldancer",
+    "gihwr": 0.525,
+    "grade": "C-",
+    "rarity": "rare",
+    "color": "U",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.518,
+        "grade": "D+"
+      },
+      "UB": {
+        "gihwr": 0.522,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.539,
+        "grade": "C+"
+      },
+      "UG": {
+        "gihwr": 0.512,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{1}{U}"
+  },
+  "83762": {
+    "name": "Mesmerizing Dose",
+    "gihwr": 0.533,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.521,
+        "grade": "B-"
+      },
+      "WU": {
+        "gihwr": 0.539,
+        "grade": "C"
+      },
+      "UB": {
+        "gihwr": 0.541,
+        "grade": "B-"
+      },
+      "UR": {
+        "gihwr": 0.522,
+        "grade": "C"
+      },
+      "UG": {
+        "gihwr": 0.544,
+        "grade": "B-"
+      },
+      "UBG": {
+        "gihwr": 0.475,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{1}{U}{U}"
+  },
+  "83763": {
+    "name": "Mindsplice Apparatus",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "rare",
+    "color": "U",
+    "manaValue": 4,
+    "isLand": false,
+    "manaCost": "{3}{U}"
+  },
+  "83764": {
+    "name": "Minor Misstep",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "uncommon",
+    "color": "U",
+    "manaValue": 1,
+    "isLand": false,
+    "manaCost": "{U}"
+  },
+  "83765": {
+    "name": "Prologue to Phyresis",
+    "gihwr": 0.487,
+    "grade": "D-",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.449,
+        "grade": "F"
+      },
+      "WU": {
+        "gihwr": 0.485,
+        "grade": "D-"
+      },
+      "UB": {
+        "gihwr": 0.503,
+        "grade": "D+"
+      },
+      "UR": {
+        "gihwr": 0.461,
+        "grade": "F"
+      },
+      "UG": {
+        "gihwr": 0.492,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{1}{U}"
+  },
+  "83766": {
+    "name": "Quicksilver Fisher",
+    "gihwr": 0.515,
+    "grade": "D+",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.539,
+        "grade": "B+"
+      },
+      "WU": {
+        "gihwr": 0.522,
+        "grade": "C-"
+      },
+      "UB": {
+        "gihwr": 0.509,
+        "grade": "C-"
+      },
+      "UR": {
+        "gihwr": 0.511,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.528,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{3}{U}{U}"
+  },
+  "83767": {
+    "name": "Reject Imperfection",
+    "gihwr": 0.502,
+    "grade": "D",
+    "rarity": "uncommon",
+    "color": "U",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.492,
+        "grade": "D-"
+      },
+      "UB": {
+        "gihwr": 0.505,
+        "grade": "C-"
+      },
+      "UR": {
+        "gihwr": 0.518,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.499,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{1}{U}{U}"
+  },
+  "83768": {
+    "name": "Serum Snare",
+    "gihwr": 0.531,
+    "grade": "C-",
+    "rarity": "uncommon",
+    "color": "U",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.521,
+        "grade": "C+"
+      },
+      "WU": {
+        "gihwr": 0.555,
+        "grade": "C+"
+      },
+      "UB": {
+        "gihwr": 0.542,
+        "grade": "B-"
+      },
+      "UR": {
+        "gihwr": 0.515,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.525,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{1}{U}"
+  },
+  "83769": {
+    "name": "Tamiyo's Immobilizer",
+    "gihwr": 0.545,
+    "grade": "C",
+    "rarity": "uncommon",
+    "color": "U",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.515,
+        "grade": "C+"
+      },
+      "WU": {
+        "gihwr": 0.562,
+        "grade": "B-"
+      },
+      "UB": {
+        "gihwr": 0.53,
+        "grade": "C+"
+      },
+      "UR": {
+        "gihwr": 0.554,
+        "grade": "B-"
+      },
+      "UG": {
+        "gihwr": 0.533,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{3}{U}"
+  },
+  "83770": {
+    "name": "Tamiyo's Logbook",
+    "gihwr": 0.453,
+    "grade": "F",
+    "rarity": "uncommon",
+    "color": "U",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.473,
+        "grade": "F"
+      },
+      "UR": {
+        "gihwr": 0.419,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{2}{U}"
+  },
+  "83771": {
+    "name": "Tekuthal, Inquiry Dominus",
+    "gihwr": 0.55,
+    "grade": "C+",
+    "rarity": "mythic",
+    "color": "U",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.554,
+        "grade": "C+"
+      },
+      "UB": {
+        "gihwr": 0.56,
+        "grade": "B"
+      },
+      "UR": {
+        "gihwr": 0.558,
+        "grade": "B"
+      },
+      "UG": {
+        "gihwr": 0.554,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{2}{U}{U}"
+  },
+  "83772": {
+    "name": "Thrummingbird",
+    "gihwr": 0.503,
+    "grade": "D",
+    "rarity": "uncommon",
+    "color": "U",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.507,
+        "grade": "D"
+      },
+      "UB": {
+        "gihwr": 0.521,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.491,
+        "grade": "D"
+      },
+      "UG": {
+        "gihwr": 0.495,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{1}{U}"
+  },
+  "83773": {
+    "name": "Transplant Theorist",
+    "gihwr": 0.524,
+    "grade": "C-",
+    "rarity": "uncommon",
+    "color": "U",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.54,
+        "grade": "C"
+      },
+      "UB": {
+        "gihwr": 0.495,
+        "grade": "D+"
+      },
+      "UR": {
+        "gihwr": 0.511,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.514,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{3}{U}"
+  },
+  "83774": {
+    "name": "Trawler Drake",
+    "gihwr": 0.528,
+    "grade": "C-",
+    "rarity": "uncommon",
+    "color": "U",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.503,
+        "grade": "C"
+      },
+      "WU": {
+        "gihwr": 0.496,
+        "grade": "D"
+      },
+      "UB": {
+        "gihwr": 0.531,
+        "grade": "C+"
+      },
+      "UR": {
+        "gihwr": 0.54,
+        "grade": "C+"
+      },
+      "UG": {
+        "gihwr": 0.542,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{2}{U}"
+  },
+  "83775": {
+    "name": "Unctus, Grand Metatect",
+    "gihwr": 0.58,
+    "grade": "B",
+    "rarity": "rare",
+    "color": "U",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.614,
+        "grade": "A"
+      },
+      "UB": {
+        "gihwr": 0.554,
+        "grade": "B"
+      },
+      "UR": {
+        "gihwr": 0.557,
+        "grade": "B"
+      },
+      "UG": {
+        "gihwr": 0.568,
+        "grade": "B+"
+      }
+    },
+    "manaCost": "{1}{U}{U}"
+  },
+  "83776": {
+    "name": "Unctus's Retrofitter",
+    "gihwr": 0.577,
+    "grade": "B-",
+    "rarity": "uncommon",
+    "color": "U",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.549,
+        "grade": "A-"
+      },
+      "WU": {
+        "gihwr": 0.601,
+        "grade": "A-"
+      },
+      "UB": {
+        "gihwr": 0.537,
+        "grade": "C+"
+      },
+      "UR": {
+        "gihwr": 0.569,
+        "grade": "B+"
+      },
+      "UG": {
+        "gihwr": 0.572,
+        "grade": "B+"
+      }
+    },
+    "manaCost": "{2}{U}"
+  },
+  "83777": {
+    "name": "Vivisurgeon's Insight",
+    "gihwr": 0.531,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.528,
+        "grade": "C-"
+      },
+      "UB": {
+        "gihwr": 0.549,
+        "grade": "B-"
+      },
+      "UR": {
+        "gihwr": 0.525,
+        "grade": "C"
+      },
+      "UG": {
+        "gihwr": 0.517,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{3}{U}{U}"
+  },
+  "83778": {
+    "name": "Watchful Blisterzoa",
+    "gihwr": 0.502,
+    "grade": "D",
+    "rarity": "uncommon",
+    "color": "U",
+    "manaValue": 6,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.504,
+        "grade": "D"
+      },
+      "UB": {
+        "gihwr": 0.482,
+        "grade": "D"
+      },
+      "UR": {
+        "gihwr": 0.51,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.53,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{4}{U}{U}"
+  },
+  "83779": {
+    "name": "Ambulatory Edifice",
+    "gihwr": 0.564,
+    "grade": "B-",
+    "rarity": "uncommon",
+    "color": "B",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.579,
+        "grade": "B-"
+      },
+      "UB": {
+        "gihwr": 0.555,
+        "grade": "B"
+      },
+      "BR": {
+        "gihwr": 0.567,
+        "grade": "B"
+      },
+      "BG": {
+        "gihwr": 0.565,
+        "grade": "B+"
+      }
+    },
+    "manaCost": "{2}{B}"
+  },
+  "83780": {
+    "name": "Annihilating Glare",
+    "gihwr": 0.529,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "B": {
+        "gihwr": 0.513,
+        "grade": "C-"
+      },
+      "WB": {
+        "gihwr": 0.556,
+        "grade": "C"
+      },
+      "UB": {
+        "gihwr": 0.512,
+        "grade": "C-"
+      },
+      "BR": {
+        "gihwr": 0.534,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.508,
+        "grade": "C-"
+      },
+      "WBG": {
+        "gihwr": 0.491,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{B}"
+  },
+  "83781": {
+    "name": "Anoint with Affliction",
+    "gihwr": 0.574,
+    "grade": "B-",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "B": {
+        "gihwr": 0.544,
+        "grade": "B"
+      },
+      "WB": {
+        "gihwr": 0.608,
+        "grade": "B+"
+      },
+      "UB": {
+        "gihwr": 0.56,
+        "grade": "B"
+      },
+      "BR": {
+        "gihwr": 0.55,
+        "grade": "B-"
+      },
+      "BG": {
+        "gihwr": 0.565,
+        "grade": "B+"
+      },
+      "WUB": {
+        "gihwr": 0.517,
+        "grade": "B-"
+      },
+      "WBG": {
+        "gihwr": 0.551,
+        "grade": "A+"
+      },
+      "UBG": {
+        "gihwr": 0.513,
+        "grade": "B"
+      },
+      "BRG": {
+        "gihwr": 0.549,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{1}{B}"
+  },
+  "83782": {
+    "name": "Archfiend of the Dross",
+    "gihwr": 0.631,
+    "grade": "A",
+    "rarity": "rare",
+    "color": "B",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.632,
+        "grade": "A"
+      },
+      "UB": {
+        "gihwr": 0.634,
+        "grade": "A+"
+      },
+      "BR": {
+        "gihwr": 0.671,
+        "grade": "A+"
+      },
+      "BG": {
+        "gihwr": 0.621,
+        "grade": "A+"
+      }
+    },
+    "manaCost": "{2}{B}{B}"
+  },
+  "83783": {
+    "name": "Bilious Skulldweller",
+    "gihwr": 0.575,
+    "grade": "B-",
+    "rarity": "uncommon",
+    "color": "B",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.599,
+        "grade": "B"
+      },
+      "UB": {
+        "gihwr": 0.573,
+        "grade": "B+"
+      },
+      "BR": {
+        "gihwr": 0.561,
+        "grade": "B-"
+      },
+      "BG": {
+        "gihwr": 0.551,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{B}"
+  },
+  "83784": {
+    "name": "Black Sun's Twilight",
+    "gihwr": 0.554,
+    "grade": "C+",
+    "rarity": "rare",
+    "color": "B",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.567,
+        "grade": "C+"
+      },
+      "UB": {
+        "gihwr": 0.544,
+        "grade": "B-"
+      },
+      "BR": {
+        "gihwr": 0.564,
+        "grade": "B"
+      },
+      "BG": {
+        "gihwr": 0.559,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{X}{B}"
+  },
+  "83785": {
+    "name": "Blightbelly Rat",
+    "gihwr": 0.545,
+    "grade": "C",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "B": {
+        "gihwr": 0.522,
+        "grade": "C"
+      },
+      "WB": {
+        "gihwr": 0.572,
+        "grade": "B-"
+      },
+      "UB": {
+        "gihwr": 0.543,
+        "grade": "B-"
+      },
+      "BR": {
+        "gihwr": 0.513,
+        "grade": "C-"
+      },
+      "BG": {
+        "gihwr": 0.526,
+        "grade": "C+"
+      },
+      "WBG": {
+        "gihwr": 0.487,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{1}{B}"
+  },
+  "83786": {
+    "name": "Bonepicker Skirge",
+    "gihwr": 0.52,
+    "grade": "D+",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "B": {
+        "gihwr": 0.456,
+        "grade": "F"
+      },
+      "WB": {
+        "gihwr": 0.542,
+        "grade": "C-"
+      },
+      "UB": {
+        "gihwr": 0.509,
+        "grade": "C-"
+      },
+      "BR": {
+        "gihwr": 0.528,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.496,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{2}{B}"
+  },
+  "83787": {
+    "name": "Chittering Skitterling",
+    "gihwr": 0.509,
+    "grade": "D+",
+    "rarity": "uncommon",
+    "color": "B",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.534,
+        "grade": "C-"
+      },
+      "UB": {
+        "gihwr": 0.519,
+        "grade": "C"
+      },
+      "BR": {
+        "gihwr": 0.449,
+        "grade": "F"
+      },
+      "BG": {
+        "gihwr": 0.485,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{2}{B}"
+  },
+  "83788": {
+    "name": "Cruel Grimnarch",
+    "gihwr": 0.534,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 6,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.541,
+        "grade": "C-"
+      },
+      "UB": {
+        "gihwr": 0.531,
+        "grade": "C+"
+      },
+      "BR": {
+        "gihwr": 0.535,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.529,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{5}{B}"
+  },
+  "83789": {
+    "name": "Cutthroat Centurion",
+    "gihwr": 0.5,
+    "grade": "D",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.502,
+        "grade": "D"
+      },
+      "UB": {
+        "gihwr": 0.471,
+        "grade": "D-"
+      },
+      "BR": {
+        "gihwr": 0.53,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.434,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{2}{B}"
+  },
+  "83790": {
+    "name": "Drivnod, Carnage Dominus",
+    "gihwr": 0.492,
+    "grade": "D-",
+    "rarity": "mythic",
+    "color": "B",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.501,
+        "grade": "D"
+      },
+      "BG": {
+        "gihwr": 0.488,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{3}{B}{B}"
+  },
+  "83791": {
+    "name": "Drown in Ichor",
+    "gihwr": 0.584,
+    "grade": "B",
+    "rarity": "uncommon",
+    "color": "B",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.615,
+        "grade": "A-"
+      },
+      "UB": {
+        "gihwr": 0.582,
+        "grade": "A-"
+      },
+      "BR": {
+        "gihwr": 0.563,
+        "grade": "B"
+      },
+      "BG": {
+        "gihwr": 0.578,
+        "grade": "A-"
+      }
+    },
+    "manaCost": "{1}{B}"
+  },
+  "83792": {
+    "name": "Duress",
+    "gihwr": 0.426,
+    "grade": "F",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 1,
+    "isLand": false,
+    "manaCost": "{B}"
+  },
+  "83793": {
+    "name": "Feed the Infection",
+    "gihwr": 0.508,
+    "grade": "D+",
+    "rarity": "uncommon",
+    "color": "B",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.525,
+        "grade": "D+"
+      },
+      "UB": {
+        "gihwr": 0.488,
+        "grade": "D"
+      },
+      "BG": {
+        "gihwr": 0.512,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{3}{B}"
+  },
+  "83794": {
+    "name": "Fleshless Gladiator",
+    "gihwr": 0.503,
+    "grade": "D",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "B": {
+        "gihwr": 0.499,
+        "grade": "D+"
+      },
+      "WB": {
+        "gihwr": 0.511,
+        "grade": "D"
+      },
+      "UB": {
+        "gihwr": 0.493,
+        "grade": "D+"
+      },
+      "BR": {
+        "gihwr": 0.518,
+        "grade": "C-"
+      },
+      "BG": {
+        "gihwr": 0.497,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{1}{B}"
+  },
+  "83795": {
+    "name": "Geth, Thane of Contracts",
+    "gihwr": 0.426,
+    "grade": "F",
+    "rarity": "rare",
+    "color": "B",
+    "manaValue": 3,
+    "isLand": false,
+    "manaCost": "{1}{B}{B}"
+  },
+  "83796": {
+    "name": "Gulping Scraptrap",
+    "gihwr": 0.516,
+    "grade": "D+",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.527,
+        "grade": "D+"
+      },
+      "UB": {
+        "gihwr": 0.53,
+        "grade": "C+"
+      },
+      "BR": {
+        "gihwr": 0.498,
+        "grade": "D"
+      },
+      "BG": {
+        "gihwr": 0.502,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{4}{B}"
+  },
+  "83797": {
+    "name": "Infectious Inquiry",
+    "gihwr": 0.513,
+    "grade": "D+",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.538,
+        "grade": "C-"
+      },
+      "UB": {
+        "gihwr": 0.514,
+        "grade": "C-"
+      },
+      "BR": {
+        "gihwr": 0.496,
+        "grade": "D"
+      },
+      "BG": {
+        "gihwr": 0.488,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{2}{B}"
+  },
+  "83798": {
+    "name": "Karumonix, the Rat King",
+    "gihwr": 0.514,
+    "grade": "D+",
+    "rarity": "rare",
+    "color": "B",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.533,
+        "grade": "C-"
+      },
+      "UB": {
+        "gihwr": 0.517,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.5,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{1}{B}{B}"
+  },
+  "83799": {
+    "name": "Necrogen Communion",
+    "gihwr": 0.508,
+    "grade": "D+",
+    "rarity": "uncommon",
+    "color": "B",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.54,
+        "grade": "C-"
+      },
+      "UB": {
+        "gihwr": 0.504,
+        "grade": "C-"
+      },
+      "BG": {
+        "gihwr": 0.485,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{1}{B}"
+  },
+  "83800": {
+    "name": "Necrosquito",
+    "gihwr": 0.51,
+    "grade": "D+",
+    "rarity": "uncommon",
+    "color": "B",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.517,
+        "grade": "D+"
+      },
+      "UB": {
+        "gihwr": 0.509,
+        "grade": "C-"
+      },
+      "BR": {
+        "gihwr": 0.531,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.496,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{3}{B}"
+  },
+  "83801": {
+    "name": "Nimraiser Paladin",
+    "gihwr": 0.536,
+    "grade": "C",
+    "rarity": "uncommon",
+    "color": "B",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.556,
+        "grade": "C"
+      },
+      "UB": {
+        "gihwr": 0.535,
+        "grade": "C+"
+      },
+      "BR": {
+        "gihwr": 0.519,
+        "grade": "C-"
+      },
+      "BG": {
+        "gihwr": 0.528,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{4}{B}"
+  },
+  "83802": {
+    "name": "Offer Immortality",
+    "gihwr": 0.527,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.549,
+        "grade": "C"
+      },
+      "UB": {
+        "gihwr": 0.51,
+        "grade": "C-"
+      },
+      "BR": {
+        "gihwr": 0.504,
+        "grade": "D+"
+      },
+      "BG": {
+        "gihwr": 0.508,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{1}{B}"
+  },
+  "83803": {
+    "name": "Pestilent Syphoner",
+    "gihwr": 0.531,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "B": {
+        "gihwr": 0.532,
+        "grade": "C+"
+      },
+      "WB": {
+        "gihwr": 0.552,
+        "grade": "C"
+      },
+      "UB": {
+        "gihwr": 0.528,
+        "grade": "C+"
+      },
+      "BR": {
+        "gihwr": 0.471,
+        "grade": "F"
+      },
+      "BG": {
+        "gihwr": 0.52,
+        "grade": "C"
+      },
+      "WBG": {
+        "gihwr": 0.477,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{1}{B}"
+  },
+  "83804": {
+    "name": "Phyrexian Arena",
+    "gihwr": 0.464,
+    "grade": "F",
+    "rarity": "rare",
+    "color": "B",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.49,
+        "grade": "D-"
+      },
+      "UB": {
+        "gihwr": 0.452,
+        "grade": "F"
+      },
+      "BG": {
+        "gihwr": 0.45,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{1}{B}{B}"
+  },
+  "83805": {
+    "name": "Phyrexian Obliterator",
+    "gihwr": 0.503,
+    "grade": "D",
+    "rarity": "mythic",
+    "color": "B",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.511,
+        "grade": "D"
+      },
+      "BG": {
+        "gihwr": 0.504,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{B}{B}{B}{B}"
+  },
+  "83806": {
+    "name": "Ravenous Necrotitan",
+    "gihwr": 0.506,
+    "grade": "D",
+    "rarity": "uncommon",
+    "color": "B",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.537,
+        "grade": "C-"
+      },
+      "UB": {
+        "gihwr": 0.49,
+        "grade": "D"
+      },
+      "BR": {
+        "gihwr": 0.481,
+        "grade": "D-"
+      },
+      "BG": {
+        "gihwr": 0.487,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{2}{B}{B}"
+  },
+  "83807": {
+    "name": "Scheming Aspirant",
+    "gihwr": 0.516,
+    "grade": "D+",
+    "rarity": "uncommon",
+    "color": "B",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.536,
+        "grade": "C-"
+      },
+      "UB": {
+        "gihwr": 0.535,
+        "grade": "C+"
+      },
+      "BR": {
+        "gihwr": 0.506,
+        "grade": "D+"
+      },
+      "BG": {
+        "gihwr": 0.484,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{1}{B}"
+  },
+  "83808": {
+    "name": "Sheoldred's Edict",
+    "gihwr": 0.545,
+    "grade": "C",
+    "rarity": "uncommon",
+    "color": "B",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.565,
+        "grade": "C+"
+      },
+      "UB": {
+        "gihwr": 0.517,
+        "grade": "C"
+      },
+      "BR": {
+        "gihwr": 0.573,
+        "grade": "B"
+      },
+      "BG": {
+        "gihwr": 0.54,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{1}{B}"
+  },
+  "83809": {
+    "name": "Sheoldred's Headcleaver",
+    "gihwr": 0.527,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.549,
+        "grade": "C"
+      },
+      "UB": {
+        "gihwr": 0.523,
+        "grade": "C"
+      },
+      "BR": {
+        "gihwr": 0.483,
+        "grade": "D-"
+      },
+      "BG": {
+        "gihwr": 0.511,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{3}{B}"
+  },
+  "83810": {
+    "name": "Stinging Hivemaster",
+    "gihwr": 0.548,
+    "grade": "C",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "B": {
+        "gihwr": 0.552,
+        "grade": "B"
+      },
+      "WB": {
+        "gihwr": 0.571,
+        "grade": "C+"
+      },
+      "UB": {
+        "gihwr": 0.536,
+        "grade": "C+"
+      },
+      "BR": {
+        "gihwr": 0.535,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.528,
+        "grade": "C+"
+      },
+      "WBG": {
+        "gihwr": 0.501,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{2}{B}"
+  },
+  "83811": {
+    "name": "Testament Bearer",
+    "gihwr": 0.544,
+    "grade": "C",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.563,
+        "grade": "C+"
+      },
+      "UB": {
+        "gihwr": 0.534,
+        "grade": "C+"
+      },
+      "BR": {
+        "gihwr": 0.559,
+        "grade": "B-"
+      },
+      "BG": {
+        "gihwr": 0.527,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{3}{B}"
+  },
+  "83812": {
+    "name": "Vat Emergence",
+    "gihwr": 0.503,
+    "grade": "D",
+    "rarity": "uncommon",
+    "color": "B",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.504,
+        "grade": "D"
+      },
+      "UB": {
+        "gihwr": 0.518,
+        "grade": "C"
+      },
+      "BR": {
+        "gihwr": 0.501,
+        "grade": "D+"
+      },
+      "BG": {
+        "gihwr": 0.509,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{4}{B}"
+  },
+  "83813": {
+    "name": "Vat of Rebirth",
+    "gihwr": 0.427,
+    "grade": "F",
+    "rarity": "uncommon",
+    "color": "B",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.419,
+        "grade": "F"
+      },
+      "UB": {
+        "gihwr": 0.415,
+        "grade": "F"
+      },
+      "BR": {
+        "gihwr": 0.443,
+        "grade": "F"
+      },
+      "BG": {
+        "gihwr": 0.437,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{B}"
+  },
+  "83814": {
+    "name": "Vraan, Executioner Thane",
+    "gihwr": 0.543,
+    "grade": "C",
+    "rarity": "rare",
+    "color": "B",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.557,
+        "grade": "C"
+      },
+      "UB": {
+        "gihwr": 0.53,
+        "grade": "C+"
+      },
+      "BR": {
+        "gihwr": 0.581,
+        "grade": "B+"
+      },
+      "BG": {
+        "gihwr": 0.523,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{1}{B}"
+  },
+  "83815": {
+    "name": "Vraska, Betrayal's Sting",
+    "gihwr": 0.577,
+    "grade": "B-",
+    "rarity": "mythic",
+    "color": "B",
+    "manaValue": 6,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.581,
+        "grade": "B-"
+      },
+      "UB": {
+        "gihwr": 0.585,
+        "grade": "A-"
+      },
+      "BG": {
+        "gihwr": 0.604,
+        "grade": "A+"
+      }
+    },
+    "manaCost": "{4}{B}{B/P}"
+  },
+  "83816": {
+    "name": "Vraska's Fall",
+    "gihwr": 0.534,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.555,
+        "grade": "C"
+      },
+      "UB": {
+        "gihwr": 0.532,
+        "grade": "C+"
+      },
+      "BR": {
+        "gihwr": 0.515,
+        "grade": "C-"
+      },
+      "BG": {
+        "gihwr": 0.521,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{2}{B}"
+  },
+  "83817": {
+    "name": "Whisper of the Dross",
+    "gihwr": 0.541,
+    "grade": "C",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "B": {
+        "gihwr": 0.539,
+        "grade": "B-"
+      },
+      "WB": {
+        "gihwr": 0.564,
+        "grade": "C+"
+      },
+      "UB": {
+        "gihwr": 0.545,
+        "grade": "B-"
+      },
+      "BR": {
+        "gihwr": 0.5,
+        "grade": "D+"
+      },
+      "BG": {
+        "gihwr": 0.522,
+        "grade": "C"
+      },
+      "WBG": {
+        "gihwr": 0.486,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{B}"
+  },
+  "83818": {
+    "name": "All Will Be One",
+    "gihwr": 0.503,
+    "grade": "D",
+    "rarity": "mythic",
+    "color": "R",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "UR": {
+        "gihwr": 0.532,
+        "grade": "C"
+      },
+      "RG": {
+        "gihwr": 0.498,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{3}{R}{R}"
+  },
+  "83819": {
+    "name": "Awaken the Sleeper",
+    "gihwr": 0.516,
+    "grade": "D+",
+    "rarity": "uncommon",
+    "color": "R",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "BR": {
+        "gihwr": 0.535,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{3}{R}"
+  },
+  "83820": {
+    "name": "Axiom Engraver",
+    "gihwr": 0.571,
+    "grade": "B-",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.584,
+        "grade": "C+"
+      },
+      "WR": {
+        "gihwr": 0.562,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.538,
+        "grade": "C+"
+      },
+      "BR": {
+        "gihwr": 0.538,
+        "grade": "C+"
+      },
+      "RG": {
+        "gihwr": 0.586,
+        "grade": "B-"
+      },
+      "BRG": {
+        "gihwr": 0.514,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{1}{R}"
+  },
+  "83821": {
+    "name": "Barbed Batterfist",
+    "gihwr": 0.581,
+    "grade": "B",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.602,
+        "grade": "B-"
+      },
+      "WR": {
+        "gihwr": 0.599,
+        "grade": "B"
+      },
+      "UR": {
+        "gihwr": 0.556,
+        "grade": "B-"
+      },
+      "BR": {
+        "gihwr": 0.551,
+        "grade": "B-"
+      },
+      "RG": {
+        "gihwr": 0.577,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{1}{R}"
+  },
+  "83822": {
+    "name": "Bladegraft Aspirant",
+    "gihwr": 0.551,
+    "grade": "C+",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.586,
+        "grade": "C+"
+      },
+      "WR": {
+        "gihwr": 0.558,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.507,
+        "grade": "D+"
+      },
+      "BR": {
+        "gihwr": 0.502,
+        "grade": "D+"
+      },
+      "RG": {
+        "gihwr": 0.538,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{2}{R}"
+  },
+  "83823": {
+    "name": "Blazing Crescendo",
+    "gihwr": 0.568,
+    "grade": "B-",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.6,
+        "grade": "B-"
+      },
+      "WR": {
+        "gihwr": 0.575,
+        "grade": "C+"
+      },
+      "UR": {
+        "gihwr": 0.532,
+        "grade": "C"
+      },
+      "BR": {
+        "gihwr": 0.539,
+        "grade": "C+"
+      },
+      "RG": {
+        "gihwr": 0.573,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{1}{R}"
+  },
+  "83824": {
+    "name": "Cacophony Scamp",
+    "gihwr": 0.565,
+    "grade": "B-",
+    "rarity": "uncommon",
+    "color": "R",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.591,
+        "grade": "C+"
+      },
+      "WR": {
+        "gihwr": 0.583,
+        "grade": "B-"
+      },
+      "UR": {
+        "gihwr": 0.526,
+        "grade": "C"
+      },
+      "BR": {
+        "gihwr": 0.533,
+        "grade": "C"
+      },
+      "RG": {
+        "gihwr": 0.566,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{R}"
+  },
+  "83825": {
+    "name": "Capricious Hellraiser",
+    "gihwr": 0.559,
+    "grade": "C+",
+    "rarity": "mythic",
+    "color": "R",
+    "manaValue": 6,
+    "isLand": false,
+    "deckRatings": {
+      "WR": {
+        "gihwr": 0.543,
+        "grade": "D+"
+      },
+      "UR": {
+        "gihwr": 0.548,
+        "grade": "B-"
+      },
+      "RG": {
+        "gihwr": 0.574,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{3}{R}{R}{R}"
+  },
+  "83826": {
+    "name": "Chimney Rabble",
+    "gihwr": 0.595,
+    "grade": "B+",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.607,
+        "grade": "B"
+      },
+      "WR": {
+        "gihwr": 0.601,
+        "grade": "B"
+      },
+      "UR": {
+        "gihwr": 0.57,
+        "grade": "B+"
+      },
+      "BR": {
+        "gihwr": 0.58,
+        "grade": "B+"
+      },
+      "RG": {
+        "gihwr": 0.598,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{3}{R}"
+  },
+  "83827": {
+    "name": "Churning Reservoir",
+    "gihwr": 0.526,
+    "grade": "C-",
+    "rarity": "uncommon",
+    "color": "R",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.529,
+        "grade": "D-"
+      },
+      "WR": {
+        "gihwr": 0.472,
+        "grade": "F"
+      },
+      "UR": {
+        "gihwr": 0.536,
+        "grade": "C+"
+      },
+      "BR": {
+        "gihwr": 0.49,
+        "grade": "D"
+      },
+      "RG": {
+        "gihwr": 0.535,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{R}"
+  },
+  "83828": {
+    "name": "Dragonwing Glider",
+    "gihwr": 0.62,
+    "grade": "A",
+    "rarity": "rare",
+    "color": "R",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "WR": {
+        "gihwr": 0.626,
+        "grade": "A-"
+      },
+      "UR": {
+        "gihwr": 0.578,
+        "grade": "B+"
+      },
+      "BR": {
+        "gihwr": 0.615,
+        "grade": "A+"
+      },
+      "RG": {
+        "gihwr": 0.637,
+        "grade": "A-"
+      }
+    },
+    "manaCost": "{3}{R}{R}"
+  },
+  "83829": {
+    "name": "Exuberant Fuseling",
+    "gihwr": 0.568,
+    "grade": "B-",
+    "rarity": "uncommon",
+    "color": "R",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.601,
+        "grade": "B-"
+      },
+      "WR": {
+        "gihwr": 0.559,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.549,
+        "grade": "B-"
+      },
+      "BR": {
+        "gihwr": 0.531,
+        "grade": "C"
+      },
+      "RG": {
+        "gihwr": 0.578,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{R}"
+  },
+  "83830": {
+    "name": "Forgehammer Centurion",
+    "gihwr": 0.528,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.552,
+        "grade": "D+"
+      },
+      "WR": {
+        "gihwr": 0.524,
+        "grade": "D"
+      },
+      "UR": {
+        "gihwr": 0.493,
+        "grade": "D"
+      },
+      "BR": {
+        "gihwr": 0.498,
+        "grade": "D"
+      },
+      "RG": {
+        "gihwr": 0.537,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{2}{R}"
+  },
+  "83831": {
+    "name": "Free from Flesh",
+    "gihwr": 0.557,
+    "grade": "C+",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.567,
+        "grade": "C-"
+      },
+      "WR": {
+        "gihwr": 0.552,
+        "grade": "C-"
+      },
+      "UR": {
+        "gihwr": 0.531,
+        "grade": "C"
+      },
+      "BR": {
+        "gihwr": 0.523,
+        "grade": "C-"
+      },
+      "RG": {
+        "gihwr": 0.568,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{R}"
+  },
+  "83832": {
+    "name": "Furnace Punisher",
+    "gihwr": 0.575,
+    "grade": "B-",
+    "rarity": "uncommon",
+    "color": "R",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.593,
+        "grade": "B-"
+      },
+      "WR": {
+        "gihwr": 0.577,
+        "grade": "C+"
+      },
+      "UR": {
+        "gihwr": 0.546,
+        "grade": "B-"
+      },
+      "BR": {
+        "gihwr": 0.557,
+        "grade": "B-"
+      },
+      "RG": {
+        "gihwr": 0.583,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{2}{R}"
+  },
+  "83833": {
+    "name": "Furnace Strider",
+    "gihwr": 0.575,
+    "grade": "B-",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.59,
+        "grade": "C+"
+      },
+      "WR": {
+        "gihwr": 0.564,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.547,
+        "grade": "B-"
+      },
+      "BR": {
+        "gihwr": 0.545,
+        "grade": "C+"
+      },
+      "RG": {
+        "gihwr": 0.589,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{4}{R}"
+  },
+  "83834": {
+    "name": "Gleeful Demolition",
+    "gihwr": 0.53,
+    "grade": "C-",
+    "rarity": "uncommon",
+    "color": "R",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WR": {
+        "gihwr": 0.563,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.516,
+        "grade": "C-"
+      },
+      "RG": {
+        "gihwr": 0.498,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{R}"
+  },
+  "83835": {
+    "name": "Hazardous Blast",
+    "gihwr": 0.568,
+    "grade": "B-",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.567,
+        "grade": "C-"
+      },
+      "WR": {
+        "gihwr": 0.568,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.515,
+        "grade": "C-"
+      },
+      "BR": {
+        "gihwr": 0.513,
+        "grade": "C-"
+      },
+      "RG": {
+        "gihwr": 0.582,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{3}{R}"
+  },
+  "83836": {
+    "name": "Hexgold Halberd",
+    "gihwr": 0.578,
+    "grade": "B",
+    "rarity": "uncommon",
+    "color": "R",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.618,
+        "grade": "B+"
+      },
+      "WR": {
+        "gihwr": 0.587,
+        "grade": "B-"
+      },
+      "UR": {
+        "gihwr": 0.546,
+        "grade": "B-"
+      },
+      "BR": {
+        "gihwr": 0.517,
+        "grade": "C-"
+      },
+      "RG": {
+        "gihwr": 0.588,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{1}{R}"
+  },
+  "83837": {
+    "name": "Hexgold Slash",
+    "gihwr": 0.585,
+    "grade": "B",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.594,
+        "grade": "B-"
+      },
+      "WR": {
+        "gihwr": 0.598,
+        "grade": "B"
+      },
+      "UR": {
+        "gihwr": 0.552,
+        "grade": "B-"
+      },
+      "BR": {
+        "gihwr": 0.569,
+        "grade": "B"
+      },
+      "RG": {
+        "gihwr": 0.595,
+        "grade": "B-"
+      },
+      "URG": {
+        "gihwr": 0.491,
+        "grade": "D"
+      },
+      "BRG": {
+        "gihwr": 0.541,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{R}"
+  },
+  "83838": {
+    "name": "Koth, Fire of Resistance",
+    "gihwr": 0.603,
+    "grade": "B+",
+    "rarity": "rare",
+    "color": "R",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.65,
+        "grade": "A+"
+      },
+      "WR": {
+        "gihwr": 0.598,
+        "grade": "B"
+      },
+      "UR": {
+        "gihwr": 0.586,
+        "grade": "A-"
+      },
+      "BR": {
+        "gihwr": 0.601,
+        "grade": "A"
+      },
+      "RG": {
+        "gihwr": 0.607,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{2}{R}{R}"
+  },
+  "83839": {
+    "name": "Kuldotha Cackler",
+    "gihwr": 0.551,
+    "grade": "C+",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.54,
+        "grade": "D"
+      },
+      "WR": {
+        "gihwr": 0.529,
+        "grade": "D"
+      },
+      "UR": {
+        "gihwr": 0.508,
+        "grade": "C-"
+      },
+      "BR": {
+        "gihwr": 0.513,
+        "grade": "C-"
+      },
+      "RG": {
+        "gihwr": 0.565,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{2}{R}"
+  },
+  "83840": {
+    "name": "Magmatic Sprinter",
+    "gihwr": 0.511,
+    "grade": "D+",
+    "rarity": "uncommon",
+    "color": "R",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.522,
+        "grade": "F"
+      },
+      "WR": {
+        "gihwr": 0.515,
+        "grade": "D-"
+      },
+      "UR": {
+        "gihwr": 0.475,
+        "grade": "D-"
+      },
+      "BR": {
+        "gihwr": 0.517,
+        "grade": "C-"
+      },
+      "RG": {
+        "gihwr": 0.522,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{2}{R}"
+  },
+  "83841": {
+    "name": "Molten Rebuke",
+    "gihwr": 0.531,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.529,
+        "grade": "D-"
+      },
+      "WR": {
+        "gihwr": 0.535,
+        "grade": "D+"
+      },
+      "UR": {
+        "gihwr": 0.504,
+        "grade": "D+"
+      },
+      "BR": {
+        "gihwr": 0.497,
+        "grade": "D"
+      },
+      "RG": {
+        "gihwr": 0.549,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{4}{R}"
+  },
+  "83842": {
+    "name": "Nahiri's Sacrifice",
+    "gihwr": 0.477,
+    "grade": "F",
+    "rarity": "uncommon",
+    "color": "R",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WR": {
+        "gihwr": 0.517,
+        "grade": "D-"
+      },
+      "UR": {
+        "gihwr": 0.411,
+        "grade": "F"
+      },
+      "BR": {
+        "gihwr": 0.477,
+        "grade": "D-"
+      },
+      "RG": {
+        "gihwr": 0.47,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{1}{R}"
+  },
+  "83843": {
+    "name": "Oxidda Finisher",
+    "gihwr": 0.553,
+    "grade": "C+",
+    "rarity": "uncommon",
+    "color": "R",
+    "manaValue": 7,
+    "isLand": false,
+    "deckRatings": {
+      "WR": {
+        "gihwr": 0.561,
+        "grade": "C"
+      },
+      "RG": {
+        "gihwr": 0.535,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{5}{R}{R}"
+  },
+  "83844": {
+    "name": "Rebel Salvo",
+    "gihwr": 0.6,
+    "grade": "B+",
+    "rarity": "uncommon",
+    "color": "R",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.617,
+        "grade": "B+"
+      },
+      "WR": {
+        "gihwr": 0.617,
+        "grade": "B+"
+      },
+      "UR": {
+        "gihwr": 0.565,
+        "grade": "B"
+      },
+      "BR": {
+        "gihwr": 0.575,
+        "grade": "B+"
+      },
+      "RG": {
+        "gihwr": 0.609,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{2}{R}"
+  },
+  "83845": {
+    "name": "Red Sun's Twilight",
+    "gihwr": 0.515,
+    "grade": "D+",
+    "rarity": "rare",
+    "color": "R",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "RG": {
+        "gihwr": 0.539,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{X}{R}{R}"
+  },
+  "83846": {
+    "name": "Resistance Skywarden",
+    "gihwr": 0.572,
+    "grade": "B-",
+    "rarity": "uncommon",
+    "color": "R",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.588,
+        "grade": "C+"
+      },
+      "WR": {
+        "gihwr": 0.571,
+        "grade": "C+"
+      },
+      "UR": {
+        "gihwr": 0.541,
+        "grade": "C+"
+      },
+      "BR": {
+        "gihwr": 0.551,
+        "grade": "B-"
+      },
+      "RG": {
+        "gihwr": 0.584,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{3}{R}{R}"
+  },
+  "83847": {
+    "name": "Sawblade Scamp",
+    "gihwr": 0.536,
+    "grade": "C",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.566,
+        "grade": "C-"
+      },
+      "WR": {
+        "gihwr": 0.563,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.505,
+        "grade": "D+"
+      },
+      "BR": {
+        "gihwr": 0.501,
+        "grade": "D+"
+      },
+      "RG": {
+        "gihwr": 0.539,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{R}"
+  },
+  "83848": {
+    "name": "Shrapnel Slinger",
+    "gihwr": 0.547,
+    "grade": "C",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.56,
+        "grade": "D+"
+      },
+      "WR": {
+        "gihwr": 0.56,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.519,
+        "grade": "C-"
+      },
+      "BR": {
+        "gihwr": 0.526,
+        "grade": "C"
+      },
+      "RG": {
+        "gihwr": 0.551,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{1}{R}"
+  },
+  "83849": {
+    "name": "Slobad, Iron Goblin",
+    "gihwr": 0.532,
+    "grade": "C-",
+    "rarity": "rare",
+    "color": "R",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WR": {
+        "gihwr": 0.546,
+        "grade": "C-"
+      },
+      "RG": {
+        "gihwr": 0.533,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{2}{R}"
+  },
+  "83850": {
+    "name": "Solphim, Mayhem Dominus",
+    "gihwr": 0.587,
+    "grade": "B",
+    "rarity": "mythic",
+    "color": "R",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WR": {
+        "gihwr": 0.593,
+        "grade": "B-"
+      },
+      "UR": {
+        "gihwr": 0.56,
+        "grade": "B"
+      },
+      "RG": {
+        "gihwr": 0.604,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{2}{R}{R}"
+  },
+  "83851": {
+    "name": "Thrill of Possibility",
+    "gihwr": 0.495,
+    "grade": "D",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.514,
+        "grade": "F"
+      },
+      "WR": {
+        "gihwr": 0.501,
+        "grade": "F"
+      },
+      "UR": {
+        "gihwr": 0.467,
+        "grade": "F"
+      },
+      "BR": {
+        "gihwr": 0.483,
+        "grade": "D-"
+      },
+      "RG": {
+        "gihwr": 0.514,
+        "grade": "D-"
+      }
+    },
+    "manaCost": "{1}{R}"
+  },
+  "83852": {
+    "name": "Urabrask's Anointer",
+    "gihwr": 0.566,
+    "grade": "B-",
+    "rarity": "uncommon",
+    "color": "R",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.552,
+        "grade": "D+"
+      },
+      "WR": {
+        "gihwr": 0.538,
+        "grade": "D+"
+      },
+      "UR": {
+        "gihwr": 0.542,
+        "grade": "C+"
+      },
+      "BR": {
+        "gihwr": 0.53,
+        "grade": "C"
+      },
+      "RG": {
+        "gihwr": 0.584,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{3}{R}"
+  },
+  "83853": {
+    "name": "Urabrask's Forge",
+    "gihwr": 0.621,
+    "grade": "A",
+    "rarity": "rare",
+    "color": "R",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WR": {
+        "gihwr": 0.617,
+        "grade": "B+"
+      },
+      "UR": {
+        "gihwr": 0.616,
+        "grade": "A+"
+      },
+      "BR": {
+        "gihwr": 0.619,
+        "grade": "A+"
+      },
+      "RG": {
+        "gihwr": 0.639,
+        "grade": "A-"
+      }
+    },
+    "manaCost": "{2}{R}"
+  },
+  "83854": {
+    "name": "Vindictive Flamestoker",
+    "gihwr": 0.571,
+    "grade": "B-",
+    "rarity": "rare",
+    "color": "R",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WR": {
+        "gihwr": 0.574,
+        "grade": "C+"
+      },
+      "UR": {
+        "gihwr": 0.548,
+        "grade": "B-"
+      },
+      "BR": {
+        "gihwr": 0.578,
+        "grade": "B+"
+      },
+      "RG": {
+        "gihwr": 0.584,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{R}"
+  },
+  "83855": {
+    "name": "Volt Charge",
+    "gihwr": 0.564,
+    "grade": "B-",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.574,
+        "grade": "C"
+      },
+      "WR": {
+        "gihwr": 0.567,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.536,
+        "grade": "C+"
+      },
+      "BR": {
+        "gihwr": 0.541,
+        "grade": "C+"
+      },
+      "RG": {
+        "gihwr": 0.581,
+        "grade": "C+"
+      },
+      "URG": {
+        "gihwr": 0.512,
+        "grade": "B"
+      },
+      "BRG": {
+        "gihwr": 0.542,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{2}{R}"
+  },
+  "83856": {
+    "name": "Vulshok Splitter",
+    "gihwr": 0.551,
+    "grade": "C+",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.564,
+        "grade": "C-"
+      },
+      "WR": {
+        "gihwr": 0.564,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.515,
+        "grade": "C-"
+      },
+      "BR": {
+        "gihwr": 0.527,
+        "grade": "C"
+      },
+      "RG": {
+        "gihwr": 0.543,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{3}{R}"
+  },
+  "83857": {
+    "name": "Adaptive Sporesinger",
+    "gihwr": 0.505,
+    "grade": "D",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.512,
+        "grade": "D"
+      },
+      "UG": {
+        "gihwr": 0.471,
+        "grade": "F"
+      },
+      "BG": {
+        "gihwr": 0.476,
+        "grade": "D"
+      },
+      "RG": {
+        "gihwr": 0.53,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{2}{G}"
+  },
+  "83858": {
+    "name": "Armored Scrapgorger",
+    "gihwr": 0.586,
+    "grade": "B",
+    "rarity": "uncommon",
+    "color": "G",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.563,
+        "grade": "C+"
+      },
+      "UG": {
+        "gihwr": 0.558,
+        "grade": "B"
+      },
+      "BG": {
+        "gihwr": 0.538,
+        "grade": "B-"
+      },
+      "RG": {
+        "gihwr": 0.612,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{1}{G}"
+  },
+  "83859": {
+    "name": "Bloated Contaminator",
+    "gihwr": 0.596,
+    "grade": "B+",
+    "rarity": "rare",
+    "color": "G",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.623,
+        "grade": "A"
+      },
+      "UG": {
+        "gihwr": 0.576,
+        "grade": "A-"
+      },
+      "BG": {
+        "gihwr": 0.572,
+        "grade": "B+"
+      },
+      "RG": {
+        "gihwr": 0.608,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{2}{G}"
+  },
+  "83860": {
+    "name": "Branchblight Stalker",
+    "gihwr": 0.534,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "G": {
+        "gihwr": 0.517,
+        "grade": "D"
+      },
+      "WG": {
+        "gihwr": 0.546,
+        "grade": "C"
+      },
+      "UG": {
+        "gihwr": 0.518,
+        "grade": "C-"
+      },
+      "BG": {
+        "gihwr": 0.53,
+        "grade": "C+"
+      },
+      "RG": {
+        "gihwr": 0.535,
+        "grade": "D+"
+      },
+      "WBG": {
+        "gihwr": 0.502,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{1}{G}"
+  },
+  "83861": {
+    "name": "Cankerbloom",
+    "gihwr": 0.59,
+    "grade": "B",
+    "rarity": "uncommon",
+    "color": "G",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.577,
+        "grade": "B-"
+      },
+      "UG": {
+        "gihwr": 0.574,
+        "grade": "B+"
+      },
+      "BG": {
+        "gihwr": 0.571,
+        "grade": "B+"
+      },
+      "RG": {
+        "gihwr": 0.608,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{1}{G}"
+  },
+  "83862": {
+    "name": "Carnivorous Canopy",
+    "gihwr": 0.509,
+    "grade": "D+",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.508,
+        "grade": "D"
+      },
+      "UG": {
+        "gihwr": 0.49,
+        "grade": "D"
+      },
+      "BG": {
+        "gihwr": 0.501,
+        "grade": "C-"
+      },
+      "RG": {
+        "gihwr": 0.526,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{2}{G}"
+  },
+  "83863": {
+    "name": "Conduit of Worlds",
+    "gihwr": 0.487,
+    "grade": "D-",
+    "rarity": "rare",
+    "color": "G",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.48,
+        "grade": "F"
+      },
+      "BG": {
+        "gihwr": 0.462,
+        "grade": "D-"
+      },
+      "RG": {
+        "gihwr": 0.505,
+        "grade": "D-"
+      }
+    },
+    "manaCost": "{2}{G}{G}"
+  },
+  "83864": {
+    "name": "Contagious Vorrac",
+    "gihwr": 0.595,
+    "grade": "B+",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "G": {
+        "gihwr": 0.601,
+        "grade": "A"
+      },
+      "WG": {
+        "gihwr": 0.586,
+        "grade": "B"
+      },
+      "UG": {
+        "gihwr": 0.563,
+        "grade": "B"
+      },
+      "BG": {
+        "gihwr": 0.558,
+        "grade": "B"
+      },
+      "RG": {
+        "gihwr": 0.62,
+        "grade": "B+"
+      },
+      "WBG": {
+        "gihwr": 0.529,
+        "grade": "B+"
+      },
+      "WRG": {
+        "gihwr": 0.547,
+        "grade": "C"
+      },
+      "UBG": {
+        "gihwr": 0.533,
+        "grade": "A"
+      },
+      "URG": {
+        "gihwr": 0.52,
+        "grade": "A"
+      },
+      "BRG": {
+        "gihwr": 0.546,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{2}{G}"
+  },
+  "83865": {
+    "name": "Copper Longlegs",
+    "gihwr": 0.502,
+    "grade": "D",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.503,
+        "grade": "D"
+      },
+      "UG": {
+        "gihwr": 0.489,
+        "grade": "D"
+      },
+      "BG": {
+        "gihwr": 0.482,
+        "grade": "D"
+      },
+      "RG": {
+        "gihwr": 0.521,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{1}{G}"
+  },
+  "83866": {
+    "name": "Evolved Spinoderm",
+    "gihwr": 0.6,
+    "grade": "B+",
+    "rarity": "rare",
+    "color": "G",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.574,
+        "grade": "B-"
+      },
+      "UG": {
+        "gihwr": 0.558,
+        "grade": "B"
+      },
+      "BG": {
+        "gihwr": 0.561,
+        "grade": "B"
+      },
+      "RG": {
+        "gihwr": 0.631,
+        "grade": "A-"
+      }
+    },
+    "manaCost": "{2}{G}{G}"
+  },
+  "83867": {
+    "name": "Evolving Adaptive",
+    "gihwr": 0.6,
+    "grade": "B+",
+    "rarity": "uncommon",
+    "color": "G",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.568,
+        "grade": "B-"
+      },
+      "UG": {
+        "gihwr": 0.59,
+        "grade": "A"
+      },
+      "BG": {
+        "gihwr": 0.543,
+        "grade": "B-"
+      },
+      "RG": {
+        "gihwr": 0.627,
+        "grade": "B+"
+      }
+    },
+    "manaCost": "{G}"
+  },
+  "83868": {
+    "name": "Expand the Sphere",
+    "gihwr": 0.439,
+    "grade": "F",
+    "rarity": "uncommon",
+    "color": "G",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "BG": {
+        "gihwr": 0.45,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{3}{G}"
+  },
+  "83869": {
+    "name": "Green Sun's Twilight",
+    "gihwr": 0.503,
+    "grade": "D",
+    "rarity": "rare",
+    "color": "G",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.492,
+        "grade": "D-"
+      },
+      "BG": {
+        "gihwr": 0.513,
+        "grade": "C"
+      },
+      "RG": {
+        "gihwr": 0.509,
+        "grade": "D-"
+      }
+    },
+    "manaCost": "{X}{G}"
+  },
+  "83870": {
+    "name": "Ichorspit Basilisk",
+    "gihwr": 0.507,
+    "grade": "D",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "G": {
+        "gihwr": 0.505,
+        "grade": "D-"
+      },
+      "WG": {
+        "gihwr": 0.531,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.477,
+        "grade": "D-"
+      },
+      "BG": {
+        "gihwr": 0.498,
+        "grade": "D+"
+      },
+      "RG": {
+        "gihwr": 0.504,
+        "grade": "D-"
+      },
+      "WBG": {
+        "gihwr": 0.464,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{2}{G}"
+  },
+  "83871": {
+    "name": "Incubation Sac",
+    "gihwr": 0.572,
+    "grade": "B-",
+    "rarity": "uncommon",
+    "color": "G",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.558,
+        "grade": "C+"
+      },
+      "UG": {
+        "gihwr": 0.531,
+        "grade": "C+"
+      },
+      "BG": {
+        "gihwr": 0.537,
+        "grade": "C+"
+      },
+      "RG": {
+        "gihwr": 0.594,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{G}"
+  },
+  "83872": {
+    "name": "Infectious Bite",
+    "gihwr": 0.57,
+    "grade": "B-",
+    "rarity": "uncommon",
+    "color": "G",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.584,
+        "grade": "B"
+      },
+      "UG": {
+        "gihwr": 0.547,
+        "grade": "B-"
+      },
+      "BG": {
+        "gihwr": 0.55,
+        "grade": "B-"
+      },
+      "RG": {
+        "gihwr": 0.584,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{1}{G}"
+  },
+  "83873": {
+    "name": "Lattice-Blade Mantis",
+    "gihwr": 0.569,
+    "grade": "B-",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "G": {
+        "gihwr": 0.564,
+        "grade": "B-"
+      },
+      "WG": {
+        "gihwr": 0.549,
+        "grade": "C"
+      },
+      "UG": {
+        "gihwr": 0.537,
+        "grade": "C+"
+      },
+      "BG": {
+        "gihwr": 0.537,
+        "grade": "C+"
+      },
+      "RG": {
+        "gihwr": 0.583,
+        "grade": "C+"
+      },
+      "BRG": {
+        "gihwr": 0.554,
+        "grade": "B+"
+      }
+    },
+    "manaCost": "{3}{G}"
+  },
+  "83874": {
+    "name": "Maze's Mantle",
+    "gihwr": 0.513,
+    "grade": "D+",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.527,
+        "grade": "D+"
+      },
+      "UG": {
+        "gihwr": 0.48,
+        "grade": "D-"
+      },
+      "BG": {
+        "gihwr": 0.491,
+        "grade": "D+"
+      },
+      "RG": {
+        "gihwr": 0.527,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{2}{G}"
+  },
+  "83875": {
+    "name": "Nissa, Ascended Animist",
+    "gihwr": 0.669,
+    "grade": "A+",
+    "rarity": "mythic",
+    "color": "G",
+    "manaValue": 7,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.657,
+        "grade": "A+"
+      },
+      "BG": {
+        "gihwr": 0.628,
+        "grade": "A+"
+      },
+      "RG": {
+        "gihwr": 0.698,
+        "grade": "A+"
+      }
+    },
+    "manaCost": "{3}{G}{G}{G/P}{G/P}"
+  },
+  "83876": {
+    "name": "Noxious Assault",
+    "gihwr": 0.471,
+    "grade": "F",
+    "rarity": "uncommon",
+    "color": "G",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.501,
+        "grade": "D"
+      },
+      "BG": {
+        "gihwr": 0.431,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{3}{G}{G}"
+  },
+  "83877": {
+    "name": "Oil-Gorger Troll",
+    "gihwr": 0.554,
+    "grade": "C+",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "G": {
+        "gihwr": 0.567,
+        "grade": "B-"
+      },
+      "WG": {
+        "gihwr": 0.525,
+        "grade": "D+"
+      },
+      "UG": {
+        "gihwr": 0.552,
+        "grade": "B-"
+      },
+      "BG": {
+        "gihwr": 0.52,
+        "grade": "C"
+      },
+      "RG": {
+        "gihwr": 0.563,
+        "grade": "C"
+      },
+      "URG": {
+        "gihwr": 0.494,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{3}{G}{G}"
+  },
+  "83878": {
+    "name": "Paladin of Predation",
+    "gihwr": 0.501,
+    "grade": "D",
+    "rarity": "uncommon",
+    "color": "G",
+    "manaValue": 7,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.51,
+        "grade": "D"
+      },
+      "UG": {
+        "gihwr": 0.505,
+        "grade": "D+"
+      },
+      "BG": {
+        "gihwr": 0.481,
+        "grade": "D"
+      },
+      "RG": {
+        "gihwr": 0.512,
+        "grade": "D-"
+      }
+    },
+    "manaCost": "{5}{G}{G}"
+  },
+  "83879": {
+    "name": "Plague Nurse",
+    "gihwr": 0.509,
+    "grade": "D+",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.535,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.5,
+        "grade": "D+"
+      },
+      "BG": {
+        "gihwr": 0.493,
+        "grade": "D+"
+      },
+      "RG": {
+        "gihwr": 0.488,
+        "grade": "F"
+      },
+      "WBG": {
+        "gihwr": 0.478,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{3}{G}"
+  },
+  "83880": {
+    "name": "Predation Steward",
+    "gihwr": 0.548,
+    "grade": "C",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "G": {
+        "gihwr": 0.518,
+        "grade": "D"
+      },
+      "WG": {
+        "gihwr": 0.515,
+        "grade": "D+"
+      },
+      "UG": {
+        "gihwr": 0.526,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.508,
+        "grade": "C-"
+      },
+      "RG": {
+        "gihwr": 0.563,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{1}{G}"
+  },
+  "83881": {
+    "name": "Rustvine Cultivator",
+    "gihwr": 0.558,
+    "grade": "C+",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "G": {
+        "gihwr": 0.552,
+        "grade": "C+"
+      },
+      "WG": {
+        "gihwr": 0.539,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.526,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.523,
+        "grade": "C"
+      },
+      "RG": {
+        "gihwr": 0.576,
+        "grade": "C+"
+      },
+      "WBG": {
+        "gihwr": 0.488,
+        "grade": "D+"
+      },
+      "BRG": {
+        "gihwr": 0.534,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{G}"
+  },
+  "83882": {
+    "name": "Ruthless Predation",
+    "gihwr": 0.56,
+    "grade": "C+",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "G": {
+        "gihwr": 0.56,
+        "grade": "C+"
+      },
+      "WG": {
+        "gihwr": 0.558,
+        "grade": "C+"
+      },
+      "UG": {
+        "gihwr": 0.529,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.53,
+        "grade": "C+"
+      },
+      "RG": {
+        "gihwr": 0.58,
+        "grade": "C+"
+      },
+      "WBG": {
+        "gihwr": 0.499,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{1}{G}"
+  },
+  "83883": {
+    "name": "Skyscythe Engulfer",
+    "gihwr": 0.529,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 6,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.532,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.528,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.519,
+        "grade": "C"
+      },
+      "RG": {
+        "gihwr": 0.539,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{5}{G}"
+  },
+  "83884": {
+    "name": "Sylvok Battle-Chair",
+    "gihwr": 0.566,
+    "grade": "B-",
+    "rarity": "uncommon",
+    "color": "G",
+    "manaValue": 6,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.559,
+        "grade": "C+"
+      },
+      "UG": {
+        "gihwr": 0.539,
+        "grade": "C+"
+      },
+      "BG": {
+        "gihwr": 0.541,
+        "grade": "B-"
+      },
+      "RG": {
+        "gihwr": 0.583,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{4}{G}{G}"
+  },
+  "83885": {
+    "name": "Thirsting Roots",
+    "gihwr": 0.485,
+    "grade": "D-",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.485,
+        "grade": "F"
+      },
+      "UG": {
+        "gihwr": 0.484,
+        "grade": "D-"
+      },
+      "BG": {
+        "gihwr": 0.472,
+        "grade": "D-"
+      },
+      "RG": {
+        "gihwr": 0.504,
+        "grade": "D-"
+      },
+      "WBG": {
+        "gihwr": 0.448,
+        "grade": "F"
+      },
+      "UBG": {
+        "gihwr": 0.477,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{G}"
+  },
+  "83886": {
+    "name": "Thrun, Breaker of Silence",
+    "gihwr": 0.618,
+    "grade": "A-",
+    "rarity": "rare",
+    "color": "G",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.607,
+        "grade": "B+"
+      },
+      "UG": {
+        "gihwr": 0.609,
+        "grade": "A+"
+      },
+      "BG": {
+        "gihwr": 0.588,
+        "grade": "A-"
+      },
+      "RG": {
+        "gihwr": 0.641,
+        "grade": "A-"
+      }
+    },
+    "manaCost": "{3}{G}{G}"
+  },
+  "83887": {
+    "name": "Titanic Growth",
+    "gihwr": 0.553,
+    "grade": "C+",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.561,
+        "grade": "C+"
+      },
+      "UG": {
+        "gihwr": 0.51,
+        "grade": "C-"
+      },
+      "BG": {
+        "gihwr": 0.521,
+        "grade": "C"
+      },
+      "RG": {
+        "gihwr": 0.568,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{1}{G}"
+  },
+  "83888": {
+    "name": "Tyrranax Atrocity",
+    "gihwr": 0.537,
+    "grade": "C",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.55,
+        "grade": "C"
+      },
+      "UG": {
+        "gihwr": 0.523,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.538,
+        "grade": "B-"
+      },
+      "RG": {
+        "gihwr": 0.531,
+        "grade": "D+"
+      },
+      "WBG": {
+        "gihwr": 0.511,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{3}{G}{G}"
+  },
+  "83889": {
+    "name": "Tyrranax Rex",
+    "gihwr": 0.598,
+    "grade": "B+",
+    "rarity": "mythic",
+    "color": "G",
+    "manaValue": 7,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.613,
+        "grade": "A-"
+      },
+      "BG": {
+        "gihwr": 0.556,
+        "grade": "B"
+      },
+      "RG": {
+        "gihwr": 0.612,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{4}{G}{G}{G}"
+  },
+  "83890": {
+    "name": "Tyvar's Stand",
+    "gihwr": 0.571,
+    "grade": "B-",
+    "rarity": "uncommon",
+    "color": "G",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.572,
+        "grade": "B-"
+      },
+      "UG": {
+        "gihwr": 0.566,
+        "grade": "B+"
+      },
+      "BG": {
+        "gihwr": 0.548,
+        "grade": "B-"
+      },
+      "RG": {
+        "gihwr": 0.583,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{X}{G}"
+  },
+  "83891": {
+    "name": "Unnatural Restoration",
+    "gihwr": 0.502,
+    "grade": "D",
+    "rarity": "uncommon",
+    "color": "G",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.507,
+        "grade": "D"
+      },
+      "UG": {
+        "gihwr": 0.512,
+        "grade": "C-"
+      },
+      "BG": {
+        "gihwr": 0.487,
+        "grade": "D+"
+      },
+      "RG": {
+        "gihwr": 0.513,
+        "grade": "D-"
+      }
+    },
+    "manaCost": "{1}{G}"
+  },
+  "83892": {
+    "name": "Venerated Rotpriest",
+    "gihwr": 0.559,
+    "grade": "C+",
+    "rarity": "rare",
+    "color": "G",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.599,
+        "grade": "B+"
+      },
+      "UG": {
+        "gihwr": 0.526,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.559,
+        "grade": "B"
+      },
+      "RG": {
+        "gihwr": 0.518,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{G}"
+  },
+  "83893": {
+    "name": "Venomous Brutalizer",
+    "gihwr": 0.536,
+    "grade": "C",
+    "rarity": "uncommon",
+    "color": "G",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.543,
+        "grade": "C"
+      },
+      "UG": {
+        "gihwr": 0.537,
+        "grade": "C+"
+      },
+      "BG": {
+        "gihwr": 0.528,
+        "grade": "C+"
+      },
+      "RG": {
+        "gihwr": 0.535,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{2}{G}{G}"
+  },
+  "83894": {
+    "name": "Viral Spawning",
+    "gihwr": 0.552,
+    "grade": "C+",
+    "rarity": "uncommon",
+    "color": "G",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.586,
+        "grade": "B"
+      },
+      "UG": {
+        "gihwr": 0.513,
+        "grade": "C-"
+      },
+      "BG": {
+        "gihwr": 0.541,
+        "grade": "B-"
+      },
+      "RG": {
+        "gihwr": 0.553,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{2}{G}"
+  },
+  "83895": {
+    "name": "Zopandrel, Hunger Dominus",
+    "gihwr": 0.585,
+    "grade": "B",
+    "rarity": "mythic",
+    "color": "G",
+    "manaValue": 7,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.603,
+        "grade": "B+"
+      },
+      "BG": {
+        "gihwr": 0.55,
+        "grade": "B"
+      },
+      "RG": {
+        "gihwr": 0.607,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{5}{G}{G}"
+  },
+  "83896": {
+    "name": "Atraxa, Grand Unifier",
+    "gihwr": 0.621,
+    "grade": "A",
+    "rarity": "mythic",
+    "color": "BGUW",
+    "manaValue": 7,
+    "isLand": false,
+    "manaCost": "{3}{G}{W}{U}{B}"
+  },
+  "83897": {
+    "name": "Bladehold War-Whip",
+    "gihwr": 0.628,
+    "grade": "A",
+    "rarity": "uncommon",
+    "color": "RW",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WR": {
+        "gihwr": 0.642,
+        "grade": "A"
+      },
+      "RG": {
+        "gihwr": 0.573,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{1}{R}{W}"
+  },
+  "83898": {
+    "name": "Cephalopod Sentry",
+    "gihwr": 0.576,
+    "grade": "B-",
+    "rarity": "uncommon",
+    "color": "UW",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.584,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{2}{W}{U}"
+  },
+  "83899": {
+    "name": "Charforger",
+    "gihwr": 0.563,
+    "grade": "C+",
+    "rarity": "uncommon",
+    "color": "BR",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "BR": {
+        "gihwr": 0.576,
+        "grade": "B+"
+      },
+      "RG": {
+        "gihwr": 0.546,
+        "grade": "C-"
+      },
+      "BRG": {
+        "gihwr": 0.544,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{1}{B}{R}"
+  },
+  "83900": {
+    "name": "Cinderslash Ravager",
+    "gihwr": 0.621,
+    "grade": "A",
+    "rarity": "uncommon",
+    "color": "GR",
+    "manaValue": 6,
+    "isLand": false,
+    "deckRatings": {
+      "UR": {
+        "gihwr": 0.596,
+        "grade": "A"
+      },
+      "RG": {
+        "gihwr": 0.63,
+        "grade": "A-"
+      }
+    },
+    "manaCost": "{4}{R}{G}"
+  },
+  "83901": {
+    "name": "Ezuri, Stalker of Spheres",
+    "gihwr": 0.509,
+    "grade": "D+",
+    "rarity": "rare",
+    "color": "GU",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "UG": {
+        "gihwr": 0.514,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{2}{G}{U}"
+  },
+  "83902": {
+    "name": "Glissa Sunslayer",
+    "gihwr": 0.592,
+    "grade": "B+",
+    "rarity": "rare",
+    "color": "BG",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.575,
+        "grade": "B-"
+      },
+      "WG": {
+        "gihwr": 0.569,
+        "grade": "B-"
+      },
+      "BG": {
+        "gihwr": 0.615,
+        "grade": "A+"
+      },
+      "RG": {
+        "gihwr": 0.592,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{1}{B}{G}"
+  },
+  "83903": {
+    "name": "Jor Kadeen, First Goldwarden",
+    "gihwr": 0.58,
+    "grade": "B",
+    "rarity": "rare",
+    "color": "RW",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WR": {
+        "gihwr": 0.583,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{R}{W}"
+  },
+  "83904": {
+    "name": "Kaito, Dancing Shadow",
+    "gihwr": 0.588,
+    "grade": "B",
+    "rarity": "rare",
+    "color": "BU",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.571,
+        "grade": "B-"
+      },
+      "WB": {
+        "gihwr": 0.601,
+        "grade": "B+"
+      },
+      "UB": {
+        "gihwr": 0.603,
+        "grade": "A+"
+      },
+      "UR": {
+        "gihwr": 0.587,
+        "grade": "A-"
+      },
+      "BG": {
+        "gihwr": 0.561,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{2}{U}{B}"
+  },
+  "83905": {
+    "name": "Kaya, Intangible Slayer",
+    "gihwr": 0.566,
+    "grade": "B-",
+    "rarity": "rare",
+    "color": "BW",
+    "manaValue": 7,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.578,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{3}{W}{W}{B}{B}"
+  },
+  "83906": {
+    "name": "Kethek, Crucible Goliath",
+    "gihwr": 0.512,
+    "grade": "D+",
+    "rarity": "rare",
+    "color": "BR",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "BR": {
+        "gihwr": 0.531,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{2}{B}{R}"
+  },
+  "83907": {
+    "name": "Lukka, Bound to Ruin",
+    "gihwr": 0.625,
+    "grade": "A",
+    "rarity": "mythic",
+    "color": "GR",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "RG": {
+        "gihwr": 0.647,
+        "grade": "A"
+      }
+    },
+    "manaCost": "{2}{R}{R/G/P}{G}"
+  },
+  "83908": {
+    "name": "Malcator, Purity Overseer",
+    "gihwr": 0.588,
+    "grade": "B",
+    "rarity": "rare",
+    "color": "UW",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.602,
+        "grade": "A-"
+      }
+    },
+    "manaCost": "{1}{W}{U}"
+  },
+  "83909": {
+    "name": "Melira, the Living Cure",
+    "gihwr": 0.56,
+    "grade": "C+",
+    "rarity": "rare",
+    "color": "GW",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.574,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{G}{W}"
+  },
+  "83910": {
+    "name": "Migloz, Maze Crusher",
+    "gihwr": 0.669,
+    "grade": "A+",
+    "rarity": "rare",
+    "color": "GR",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "RG": {
+        "gihwr": 0.69,
+        "grade": "A+"
+      }
+    },
+    "manaCost": "{1}{R}{G}"
+  },
+  "83911": {
+    "name": "Nahiri, the Unforgiving",
+    "gihwr": 0.515,
+    "grade": "D+",
+    "rarity": "mythic",
+    "color": "RW",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WR": {
+        "gihwr": 0.525,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{1}{R}{R/W/P}{W}"
+  },
+  "83912": {
+    "name": "Necrogen Rotpriest",
+    "gihwr": 0.537,
+    "grade": "C",
+    "rarity": "uncommon",
+    "color": "BG",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.535,
+        "grade": "C-"
+      },
+      "WG": {
+        "gihwr": 0.541,
+        "grade": "C-"
+      },
+      "BG": {
+        "gihwr": 0.547,
+        "grade": "B-"
+      },
+      "WBG": {
+        "gihwr": 0.511,
+        "grade": "C+"
+      }
+    },
+    "manaCost": "{2}{B}{G}"
+  },
+  "83913": {
+    "name": "Ovika, Enigma Goliath",
+    "gihwr": 0.53,
+    "grade": "C-",
+    "rarity": "rare",
+    "color": "RU",
+    "manaValue": 7,
+    "isLand": false,
+    "deckRatings": {
+      "UR": {
+        "gihwr": 0.532,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{5}{U}{R}"
+  },
+  "83914": {
+    "name": "Ria Ivor, Bane of Bladehold",
+    "gihwr": 0.562,
+    "grade": "C+",
+    "rarity": "rare",
+    "color": "BW",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.584,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{2}{W}{B}"
+  },
+  "83915": {
+    "name": "Serum-Core Chimera",
+    "gihwr": 0.52,
+    "grade": "D+",
+    "rarity": "uncommon",
+    "color": "RU",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "UB": {
+        "gihwr": 0.531,
+        "grade": "C+"
+      },
+      "UR": {
+        "gihwr": 0.53,
+        "grade": "C"
+      },
+      "UG": {
+        "gihwr": 0.466,
+        "grade": "F"
+      },
+      "RG": {
+        "gihwr": 0.513,
+        "grade": "D-"
+      },
+      "URG": {
+        "gihwr": 0.502,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{2}{U}{R}"
+  },
+  "83916": {
+    "name": "Slaughter Singer",
+    "gihwr": 0.585,
+    "grade": "B",
+    "rarity": "uncommon",
+    "color": "GW",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.559,
+        "grade": "C+"
+      },
+      "WG": {
+        "gihwr": 0.601,
+        "grade": "B+"
+      },
+      "WBG": {
+        "gihwr": 0.482,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{G}{W}"
+  },
+  "83917": {
+    "name": "Tainted Observer",
+    "gihwr": 0.512,
+    "grade": "D+",
+    "rarity": "uncommon",
+    "color": "GU",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.445,
+        "grade": "F"
+      },
+      "UB": {
+        "gihwr": 0.481,
+        "grade": "D"
+      },
+      "UG": {
+        "gihwr": 0.525,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.521,
+        "grade": "C"
+      },
+      "UBG": {
+        "gihwr": 0.508,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{1}{G}{U}"
+  },
+  "83918": {
+    "name": "Tyvar, Jubilant Brawler",
+    "gihwr": 0.499,
+    "grade": "D",
+    "rarity": "rare",
+    "color": "BG",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "BG": {
+        "gihwr": 0.523,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{1}{B}{G}"
+  },
+  "83919": {
+    "name": "Venser, Corpse Puppet",
+    "gihwr": 0.562,
+    "grade": "C+",
+    "rarity": "rare",
+    "color": "BU",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "UB": {
+        "gihwr": 0.579,
+        "grade": "A-"
+      }
+    },
+    "manaCost": "{U}{B}"
+  },
+  "83920": {
+    "name": "Vivisection Evangelist",
+    "gihwr": 0.562,
+    "grade": "C+",
+    "rarity": "uncommon",
+    "color": "BW",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.583,
+        "grade": "B-"
+      },
+      "WG": {
+        "gihwr": 0.503,
+        "grade": "D"
+      },
+      "UB": {
+        "gihwr": 0.488,
+        "grade": "D"
+      },
+      "BG": {
+        "gihwr": 0.509,
+        "grade": "C-"
+      },
+      "WBG": {
+        "gihwr": 0.503,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{3}{W}{B}"
+  },
+  "83921": {
+    "name": "Voidwing Hybrid",
+    "gihwr": 0.551,
+    "grade": "C+",
+    "rarity": "uncommon",
+    "color": "BU",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "UB": {
+        "gihwr": 0.568,
+        "grade": "B+"
+      },
+      "UBG": {
+        "gihwr": 0.463,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{U}{B}"
+  },
+  "83922": {
+    "name": "Argentum Masticore",
+    "gihwr": 0.548,
+    "grade": "C",
+    "rarity": "rare",
+    "color": "",
+    "manaValue": 5,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.558,
+        "grade": "C+"
+      },
+      "WB": {
+        "gihwr": 0.533,
+        "grade": "C-"
+      },
+      "WR": {
+        "gihwr": 0.566,
+        "grade": "C"
+      },
+      "WG": {
+        "gihwr": 0.559,
+        "grade": "C+"
+      },
+      "UB": {
+        "gihwr": 0.519,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.515,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.587,
+        "grade": "A"
+      },
+      "BG": {
+        "gihwr": 0.562,
+        "grade": "B"
+      },
+      "RG": {
+        "gihwr": 0.566,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{5}"
+  },
+  "83923": {
+    "name": "Atraxa's Skitterfang",
+    "gihwr": 0.569,
+    "grade": "B-",
+    "rarity": "uncommon",
+    "color": "",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.618,
+        "grade": "B+"
+      },
+      "WU": {
+        "gihwr": 0.566,
+        "grade": "B-"
+      },
+      "WB": {
+        "gihwr": 0.569,
+        "grade": "C+"
+      },
+      "WR": {
+        "gihwr": 0.583,
+        "grade": "B-"
+      },
+      "WG": {
+        "gihwr": 0.561,
+        "grade": "C+"
+      },
+      "UB": {
+        "gihwr": 0.536,
+        "grade": "C+"
+      },
+      "UR": {
+        "gihwr": 0.547,
+        "grade": "B-"
+      },
+      "UG": {
+        "gihwr": 0.573,
+        "grade": "B+"
+      },
+      "BR": {
+        "gihwr": 0.54,
+        "grade": "C+"
+      },
+      "BG": {
+        "gihwr": 0.541,
+        "grade": "B-"
+      },
+      "RG": {
+        "gihwr": 0.594,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{3}"
+  },
+  "83924": {
+    "name": "Basilica Skullbomb",
+    "gihwr": 0.515,
+    "grade": "D+",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.544,
+        "grade": "D"
+      },
+      "WU": {
+        "gihwr": 0.523,
+        "grade": "C-"
+      },
+      "WB": {
+        "gihwr": 0.505,
+        "grade": "D"
+      },
+      "WR": {
+        "gihwr": 0.528,
+        "grade": "D"
+      },
+      "WG": {
+        "gihwr": 0.509,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{1}",
+    "arenaColor": ""
+  },
+  "83925": {
+    "name": "Dross Skullbomb",
+    "gihwr": 0.497,
+    "grade": "D",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.507,
+        "grade": "D"
+      },
+      "WB": {
+        "gihwr": 0.513,
+        "grade": "D"
+      },
+      "UB": {
+        "gihwr": 0.491,
+        "grade": "D"
+      },
+      "BR": {
+        "gihwr": 0.51,
+        "grade": "D+"
+      },
+      "BG": {
+        "gihwr": 0.482,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{1}",
+    "arenaColor": ""
+  },
+  "83926": {
+    "name": "Dune Mover",
+    "gihwr": 0.527,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.538,
+        "grade": "D"
+      },
+      "WU": {
+        "gihwr": 0.529,
+        "grade": "C-"
+      },
+      "WB": {
+        "gihwr": 0.546,
+        "grade": "C"
+      },
+      "WR": {
+        "gihwr": 0.54,
+        "grade": "D+"
+      },
+      "WG": {
+        "gihwr": 0.534,
+        "grade": "C-"
+      },
+      "UB": {
+        "gihwr": 0.512,
+        "grade": "C-"
+      },
+      "UR": {
+        "gihwr": 0.5,
+        "grade": "D+"
+      },
+      "UG": {
+        "gihwr": 0.519,
+        "grade": "C-"
+      },
+      "BR": {
+        "gihwr": 0.527,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.509,
+        "grade": "C-"
+      },
+      "RG": {
+        "gihwr": 0.522,
+        "grade": "D"
+      },
+      "WBG": {
+        "gihwr": 0.517,
+        "grade": "B-"
+      }
+    },
+    "manaCost": "{2}"
+  },
+  "83927": {
+    "name": "The Filigree Sylex",
+    "gihwr": 0.549,
+    "grade": "C",
+    "rarity": "rare",
+    "color": "",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.535,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.584,
+        "grade": "A-"
+      },
+      "RG": {
+        "gihwr": 0.571,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{2}"
+  },
+  "83928": {
+    "name": "Furnace Skullbomb",
+    "gihwr": 0.505,
+    "grade": "D",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.513,
+        "grade": "F"
+      },
+      "WR": {
+        "gihwr": 0.488,
+        "grade": "F"
+      },
+      "UR": {
+        "gihwr": 0.493,
+        "grade": "D"
+      },
+      "BR": {
+        "gihwr": 0.506,
+        "grade": "D+"
+      },
+      "RG": {
+        "gihwr": 0.513,
+        "grade": "D-"
+      }
+    },
+    "manaCost": "{1}",
+    "arenaColor": ""
+  },
+  "83929": {
+    "name": "Graaz, Unstoppable Juggernaut",
+    "gihwr": 0.467,
+    "grade": "F",
+    "rarity": "rare",
+    "color": "",
+    "manaValue": 8,
+    "isLand": false,
+    "manaCost": "{8}"
+  },
+  "83930": {
+    "name": "Ichorplate Golem",
+    "gihwr": 0.542,
+    "grade": "C",
+    "rarity": "uncommon",
+    "color": "",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.589,
+        "grade": "C+"
+      },
+      "WU": {
+        "gihwr": 0.506,
+        "grade": "D"
+      },
+      "WR": {
+        "gihwr": 0.499,
+        "grade": "F"
+      },
+      "UB": {
+        "gihwr": 0.474,
+        "grade": "D-"
+      },
+      "UR": {
+        "gihwr": 0.531,
+        "grade": "C"
+      },
+      "UG": {
+        "gihwr": 0.518,
+        "grade": "C-"
+      },
+      "BR": {
+        "gihwr": 0.534,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.465,
+        "grade": "D-"
+      },
+      "RG": {
+        "gihwr": 0.566,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{3}"
+  },
+  "83931": {
+    "name": "Maze Skullbomb",
+    "gihwr": 0.508,
+    "grade": "D+",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.498,
+        "grade": "D-"
+      },
+      "UG": {
+        "gihwr": 0.505,
+        "grade": "D+"
+      },
+      "BG": {
+        "gihwr": 0.484,
+        "grade": "D"
+      },
+      "RG": {
+        "gihwr": 0.532,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{1}",
+    "arenaColor": ""
+  },
+  "83932": {
+    "name": "Mirran Safehouse",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "rare",
+    "color": "",
+    "manaValue": 3,
+    "isLand": false,
+    "manaCost": "{3}"
+  },
+  "83933": {
+    "name": "Monument to Perfection",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "rare",
+    "color": "",
+    "manaValue": 2,
+    "isLand": false,
+    "manaCost": "{2}"
+  },
+  "83934": {
+    "name": "Myr Convert",
+    "gihwr": 0.533,
+    "grade": "C-",
+    "rarity": "uncommon",
+    "color": "",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.546,
+        "grade": "C"
+      },
+      "WB": {
+        "gihwr": 0.561,
+        "grade": "C+"
+      },
+      "WR": {
+        "gihwr": 0.539,
+        "grade": "D+"
+      },
+      "WG": {
+        "gihwr": 0.544,
+        "grade": "C"
+      },
+      "UB": {
+        "gihwr": 0.523,
+        "grade": "C"
+      },
+      "UR": {
+        "gihwr": 0.506,
+        "grade": "D+"
+      },
+      "UG": {
+        "gihwr": 0.501,
+        "grade": "D+"
+      },
+      "BR": {
+        "gihwr": 0.517,
+        "grade": "C-"
+      },
+      "BG": {
+        "gihwr": 0.5,
+        "grade": "C-"
+      },
+      "RG": {
+        "gihwr": 0.553,
+        "grade": "C-"
+      }
+    },
+    "manaCost": "{2}"
+  },
+  "83935": {
+    "name": "Myr Custodian",
+    "gihwr": 0.473,
+    "grade": "F",
+    "rarity": "common",
+    "color": "",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.47,
+        "grade": "F"
+      },
+      "WB": {
+        "gihwr": 0.463,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{3}"
+  },
+  "83936": {
+    "name": "Myr Kinsmith",
+    "gihwr": 0.48,
+    "grade": "D-",
+    "rarity": "common",
+    "color": "",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.519,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{4}"
+  },
+  "83937": {
+    "name": "Phyrexian Atlas",
+    "gihwr": 0.463,
+    "grade": "F",
+    "rarity": "common",
+    "color": "",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.501,
+        "grade": "D"
+      },
+      "WB": {
+        "gihwr": 0.473,
+        "grade": "F"
+      },
+      "WG": {
+        "gihwr": 0.464,
+        "grade": "F"
+      },
+      "UB": {
+        "gihwr": 0.447,
+        "grade": "F"
+      },
+      "UG": {
+        "gihwr": 0.456,
+        "grade": "F"
+      },
+      "BG": {
+        "gihwr": 0.455,
+        "grade": "F"
+      },
+      "RG": {
+        "gihwr": 0.454,
+        "grade": "F"
+      }
+    },
+    "manaCost": "{3}"
+  },
+  "83938": {
+    "name": "Prophetic Prism",
+    "gihwr": 0.51,
+    "grade": "D+",
+    "rarity": "common",
+    "color": "",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.502,
+        "grade": "C-"
+      },
+      "WU": {
+        "gihwr": 0.52,
+        "grade": "D+"
+      },
+      "WB": {
+        "gihwr": 0.529,
+        "grade": "D+"
+      },
+      "WR": {
+        "gihwr": 0.527,
+        "grade": "D"
+      },
+      "WG": {
+        "gihwr": 0.487,
+        "grade": "D-"
+      },
+      "UB": {
+        "gihwr": 0.499,
+        "grade": "D+"
+      },
+      "UR": {
+        "gihwr": 0.507,
+        "grade": "D+"
+      },
+      "UG": {
+        "gihwr": 0.495,
+        "grade": "D"
+      },
+      "BR": {
+        "gihwr": 0.52,
+        "grade": "C-"
+      },
+      "BG": {
+        "gihwr": 0.49,
+        "grade": "D+"
+      },
+      "RG": {
+        "gihwr": 0.524,
+        "grade": "D"
+      },
+      "WUB": {
+        "gihwr": 0.486,
+        "grade": "D-"
+      },
+      "WBG": {
+        "gihwr": 0.505,
+        "grade": "C+"
+      },
+      "UBG": {
+        "gihwr": 0.509,
+        "grade": "B-"
+      },
+      "URG": {
+        "gihwr": 0.495,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{2}"
+  },
+  "83939": {
+    "name": "Prosthetic Injector",
+    "gihwr": 0.501,
+    "grade": "D",
+    "rarity": "uncommon",
+    "color": "",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.509,
+        "grade": "D+"
+      },
+      "WB": {
+        "gihwr": 0.519,
+        "grade": "D+"
+      },
+      "WR": {
+        "gihwr": 0.506,
+        "grade": "F"
+      },
+      "WG": {
+        "gihwr": 0.519,
+        "grade": "D+"
+      },
+      "UB": {
+        "gihwr": 0.504,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.467,
+        "grade": "F"
+      },
+      "BG": {
+        "gihwr": 0.482,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{1}"
+  },
+  "83940": {
+    "name": "Ribskiff",
+    "gihwr": 0.539,
+    "grade": "C",
+    "rarity": "uncommon",
+    "color": "",
+    "manaValue": 4,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.528,
+        "grade": "C-"
+      },
+      "WB": {
+        "gihwr": 0.549,
+        "grade": "C"
+      },
+      "WR": {
+        "gihwr": 0.597,
+        "grade": "B"
+      },
+      "WG": {
+        "gihwr": 0.554,
+        "grade": "C"
+      },
+      "UB": {
+        "gihwr": 0.508,
+        "grade": "C-"
+      },
+      "UR": {
+        "gihwr": 0.546,
+        "grade": "B-"
+      },
+      "UG": {
+        "gihwr": 0.534,
+        "grade": "C+"
+      },
+      "BG": {
+        "gihwr": 0.511,
+        "grade": "C-"
+      },
+      "RG": {
+        "gihwr": 0.562,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{4}"
+  },
+  "83941": {
+    "name": "Soulless Jailer",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "rare",
+    "color": "",
+    "manaValue": 2,
+    "isLand": false,
+    "manaCost": "{2}"
+  },
+  "83942": {
+    "name": "Staff of Compleation",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "mythic",
+    "color": "",
+    "manaValue": 3,
+    "isLand": false,
+    "manaCost": "{3}"
+  },
+  "83943": {
+    "name": "Surgical Skullbomb",
+    "gihwr": 0.54,
+    "grade": "C",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 1,
+    "isLand": false,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.519,
+        "grade": "C+"
+      },
+      "WU": {
+        "gihwr": 0.56,
+        "grade": "C+"
+      },
+      "UB": {
+        "gihwr": 0.531,
+        "grade": "C+"
+      },
+      "UR": {
+        "gihwr": 0.536,
+        "grade": "C+"
+      },
+      "UG": {
+        "gihwr": 0.529,
+        "grade": "C"
+      }
+    },
+    "manaCost": "{1}",
+    "arenaColor": ""
+  },
+  "83944": {
+    "name": "Sword of Forge and Frontier",
+    "gihwr": 0.593,
+    "grade": "B+",
+    "rarity": "mythic",
+    "color": "",
+    "manaValue": 3,
+    "isLand": false,
+    "deckRatings": {
+      "WR": {
+        "gihwr": 0.644,
+        "grade": "A+"
+      },
+      "RG": {
+        "gihwr": 0.604,
+        "grade": "B"
+      }
+    },
+    "manaCost": "{3}"
+  },
+  "83945": {
+    "name": "Tablet of Compleation",
+    "gihwr": 0.48,
+    "grade": "D-",
+    "rarity": "rare",
+    "color": "",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "RG": {
+        "gihwr": 0.516,
+        "grade": "D"
+      }
+    },
+    "manaCost": "{2}"
+  },
+  "83946": {
+    "name": "Zenith Chronicler",
+    "gihwr": 0.528,
+    "grade": "C-",
+    "rarity": "rare",
+    "color": "",
+    "manaValue": 2,
+    "isLand": false,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.507,
+        "grade": "D"
+      },
+      "WR": {
+        "gihwr": 0.575,
+        "grade": "C+"
+      },
+      "RG": {
+        "gihwr": 0.537,
+        "grade": "D+"
+      }
+    },
+    "manaCost": "{2}"
+  },
+  "83947": {
+    "name": "The Autonomous Furnace",
+    "gihwr": 0.541,
+    "grade": "C",
+    "rarity": "common",
+    "color": "R",
+    "manaValue": 0,
+    "isLand": true,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.563,
+        "grade": "C-"
+      },
+      "WR": {
+        "gihwr": 0.555,
+        "grade": "C-"
+      },
+      "UR": {
+        "gihwr": 0.502,
+        "grade": "D+"
+      },
+      "BR": {
+        "gihwr": 0.519,
+        "grade": "C-"
+      },
+      "RG": {
+        "gihwr": 0.55,
+        "grade": "C-"
+      }
+    },
+    "manaCost": ""
+  },
+  "83948": {
+    "name": "Blackcleave Cliffs",
+    "gihwr": 0.501,
+    "grade": "D",
+    "rarity": "rare",
+    "color": "BR",
+    "manaValue": 0,
+    "isLand": true,
+    "deckRatings": {
+      "BR": {
+        "gihwr": 0.493,
+        "grade": "D"
+      }
+    },
+    "manaCost": ""
+  },
+  "83949": {
+    "name": "Copperline Gorge",
+    "gihwr": 0.543,
+    "grade": "C",
+    "rarity": "rare",
+    "color": "GR",
+    "manaValue": 0,
+    "isLand": true,
+    "deckRatings": {
+      "RG": {
+        "gihwr": 0.551,
+        "grade": "C-"
+      }
+    },
+    "manaCost": ""
+  },
+  "83950": {
+    "name": "Darkslick Shores",
+    "gihwr": 0.509,
+    "grade": "D+",
+    "rarity": "rare",
+    "color": "BU",
+    "manaValue": 0,
+    "isLand": true,
+    "deckRatings": {
+      "UB": {
+        "gihwr": 0.526,
+        "grade": "C"
+      }
+    },
+    "manaCost": ""
+  },
+  "83951": {
+    "name": "The Dross Pits",
+    "gihwr": 0.524,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "B",
+    "manaValue": 0,
+    "isLand": true,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.548,
+        "grade": "C"
+      },
+      "UB": {
+        "gihwr": 0.515,
+        "grade": "C-"
+      },
+      "BR": {
+        "gihwr": 0.525,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.508,
+        "grade": "C-"
+      },
+      "WBG": {
+        "gihwr": 0.469,
+        "grade": "D-"
+      }
+    },
+    "manaCost": ""
+  },
+  "83952": {
+    "name": "The Fair Basilica",
+    "gihwr": 0.543,
+    "grade": "C",
+    "rarity": "common",
+    "color": "W",
+    "manaValue": 0,
+    "isLand": true,
+    "deckRatings": {
+      "W": {
+        "gihwr": 0.579,
+        "grade": "C"
+      },
+      "WU": {
+        "gihwr": 0.534,
+        "grade": "C"
+      },
+      "WB": {
+        "gihwr": 0.542,
+        "grade": "C-"
+      },
+      "WR": {
+        "gihwr": 0.559,
+        "grade": "C"
+      },
+      "WG": {
+        "gihwr": 0.538,
+        "grade": "C-"
+      },
+      "WBG": {
+        "gihwr": 0.486,
+        "grade": "D+"
+      }
+    },
+    "manaCost": ""
+  },
+  "83953": {
+    "name": "The Hunter Maze",
+    "gihwr": 0.529,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "G",
+    "manaValue": 0,
+    "isLand": true,
+    "deckRatings": {
+      "G": {
+        "gihwr": 0.527,
+        "grade": "D+"
+      },
+      "WG": {
+        "gihwr": 0.524,
+        "grade": "D+"
+      },
+      "UG": {
+        "gihwr": 0.509,
+        "grade": "C-"
+      },
+      "BG": {
+        "gihwr": 0.495,
+        "grade": "D+"
+      },
+      "RG": {
+        "gihwr": 0.552,
+        "grade": "C-"
+      },
+      "WBG": {
+        "gihwr": 0.483,
+        "grade": "D+"
+      }
+    },
+    "manaCost": ""
+  },
+  "83954": {
+    "name": "Mirrex",
+    "gihwr": 0.553,
+    "grade": "C+",
+    "rarity": "rare",
+    "color": "",
+    "manaValue": 0,
+    "isLand": true,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.563,
+        "grade": "B-"
+      },
+      "WB": {
+        "gihwr": 0.575,
+        "grade": "B-"
+      },
+      "WR": {
+        "gihwr": 0.556,
+        "grade": "C-"
+      },
+      "WG": {
+        "gihwr": 0.572,
+        "grade": "B-"
+      },
+      "UB": {
+        "gihwr": 0.522,
+        "grade": "C"
+      },
+      "RG": {
+        "gihwr": 0.582,
+        "grade": "C+"
+      }
+    },
+    "manaCost": ""
+  },
+  "83955": {
+    "name": "The Monumental Facade",
+    "gihwr": 0.532,
+    "grade": "C-",
+    "rarity": "rare",
+    "color": "",
+    "manaValue": 0,
+    "isLand": true,
+    "deckRatings": {
+      "UR": {
+        "gihwr": 0.517,
+        "grade": "C-"
+      },
+      "RG": {
+        "gihwr": 0.559,
+        "grade": "C"
+      }
+    },
+    "manaCost": ""
+  },
+  "83956": {
+    "name": "The Mycosynth Gardens",
+    "gihwr": 0.512,
+    "grade": "D+",
+    "rarity": "rare",
+    "color": "",
+    "manaValue": 0,
+    "isLand": true,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.51,
+        "grade": "D+"
+      },
+      "WR": {
+        "gihwr": 0.534,
+        "grade": "D+"
+      },
+      "RG": {
+        "gihwr": 0.551,
+        "grade": "C-"
+      }
+    },
+    "manaCost": ""
+  },
+  "83957": {
+    "name": "Razorverge Thicket",
+    "gihwr": 0.518,
+    "grade": "D+",
+    "rarity": "rare",
+    "color": "GW",
+    "manaValue": 0,
+    "isLand": true,
+    "deckRatings": {
+      "WG": {
+        "gihwr": 0.531,
+        "grade": "C-"
+      }
+    },
+    "manaCost": ""
+  },
+  "83958": {
+    "name": "Seachrome Coast",
+    "gihwr": 0.522,
+    "grade": "C-",
+    "rarity": "rare",
+    "color": "UW",
+    "manaValue": 0,
+    "isLand": true,
+    "deckRatings": {
+      "WU": {
+        "gihwr": 0.538,
+        "grade": "C"
+      }
+    },
+    "manaCost": ""
+  },
+  "83959": {
+    "name": "The Seedcore",
+    "gihwr": 0.541,
+    "grade": "C",
+    "rarity": "rare",
+    "color": "",
+    "manaValue": 0,
+    "isLand": true,
+    "deckRatings": {
+      "WB": {
+        "gihwr": 0.58,
+        "grade": "B-"
+      },
+      "WR": {
+        "gihwr": 0.596,
+        "grade": "B"
+      },
+      "WG": {
+        "gihwr": 0.549,
+        "grade": "C"
+      },
+      "BG": {
+        "gihwr": 0.483,
+        "grade": "D"
+      },
+      "RG": {
+        "gihwr": 0.533,
+        "grade": "D+"
+      }
+    },
+    "manaCost": ""
+  },
+  "83960": {
+    "name": "The Surgical Bay",
+    "gihwr": 0.514,
+    "grade": "D+",
+    "rarity": "common",
+    "color": "U",
+    "manaValue": 0,
+    "isLand": true,
+    "deckRatings": {
+      "U": {
+        "gihwr": 0.456,
+        "grade": "F"
+      },
+      "WU": {
+        "gihwr": 0.539,
+        "grade": "C"
+      },
+      "UB": {
+        "gihwr": 0.505,
+        "grade": "C-"
+      },
+      "UR": {
+        "gihwr": 0.51,
+        "grade": "C-"
+      },
+      "UG": {
+        "gihwr": 0.511,
+        "grade": "C-"
+      }
+    },
+    "manaCost": ""
+  },
+  "83961": {
+    "name": "Terramorphic Expanse",
+    "gihwr": 0.532,
+    "grade": "C-",
+    "rarity": "common",
+    "color": "",
+    "manaValue": 0,
+    "isLand": true,
+    "deckRatings": {
+      "R": {
+        "gihwr": 0.606,
+        "grade": "B"
+      },
+      "WU": {
+        "gihwr": 0.531,
+        "grade": "C-"
+      },
+      "WB": {
+        "gihwr": 0.534,
+        "grade": "C-"
+      },
+      "WR": {
+        "gihwr": 0.562,
+        "grade": "C"
+      },
+      "WG": {
+        "gihwr": 0.524,
+        "grade": "D+"
+      },
+      "UB": {
+        "gihwr": 0.502,
+        "grade": "D+"
+      },
+      "UR": {
+        "gihwr": 0.504,
+        "grade": "D+"
+      },
+      "UG": {
+        "gihwr": 0.521,
+        "grade": "C"
+      },
+      "BR": {
+        "gihwr": 0.545,
+        "grade": "C+"
+      },
+      "BG": {
+        "gihwr": 0.518,
+        "grade": "C"
+      },
+      "RG": {
+        "gihwr": 0.553,
+        "grade": "C-"
+      },
+      "WUB": {
+        "gihwr": 0.518,
+        "grade": "B-"
+      },
+      "WBG": {
+        "gihwr": 0.509,
+        "grade": "C+"
+      },
+      "UBG": {
+        "gihwr": 0.489,
+        "grade": "C-"
+      },
+      "URG": {
+        "gihwr": 0.493,
+        "grade": "D+"
+      },
+      "BRG": {
+        "gihwr": 0.541,
+        "grade": "C"
+      }
+    },
+    "manaCost": ""
+  },
+  "83967": {
+    "name": "Plains",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "basic",
+    "color": "W",
+    "manaValue": 0,
+    "isLand": true,
+    "manaCost": ""
+  },
+  "83968": {
+    "name": "Island",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "basic",
+    "color": "U",
+    "manaValue": 0,
+    "isLand": true,
+    "manaCost": ""
+  },
+  "83969": {
+    "name": "Swamp",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "basic",
+    "color": "B",
+    "manaValue": 0,
+    "isLand": true,
+    "manaCost": ""
+  },
+  "83970": {
+    "name": "Mountain",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "basic",
+    "color": "R",
+    "manaValue": 0,
+    "isLand": true,
+    "manaCost": ""
+  },
+  "83971": {
+    "name": "Forest",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "basic",
+    "color": "G",
+    "manaValue": 0,
+    "isLand": true,
+    "manaCost": ""
+  },
+  "83972": {
+    "name": "Plains",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "basic",
+    "color": "W",
+    "manaValue": 0,
+    "isLand": true,
+    "manaCost": ""
+  },
+  "83973": {
+    "name": "Island",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "basic",
+    "color": "U",
+    "manaValue": 0,
+    "isLand": true,
+    "manaCost": ""
+  },
+  "83974": {
+    "name": "Swamp",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "basic",
+    "color": "B",
+    "manaValue": 0,
+    "isLand": true,
+    "manaCost": ""
+  },
+  "83975": {
+    "name": "Mountain",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "basic",
+    "color": "R",
+    "manaValue": 0,
+    "isLand": true,
+    "manaCost": ""
+  },
+  "83976": {
+    "name": "Forest",
+    "gihwr": null,
+    "grade": null,
+    "rarity": "basic",
+    "color": "G",
+    "manaValue": 0,
+    "isLand": true,
+    "manaCost": ""
+  }
+}
