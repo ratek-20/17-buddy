@@ -22,10 +22,18 @@ def english_cards(path: Path) -> Iterator[dict]:
             yield card
 
 
+def group_name_spellings(names: set[str]) -> dict[str, set[str]]:
+    spellings: dict[str, set[str]] = {}
+    for name in names:
+        spellings.setdefault(name.casefold(), set()).add(name)
+    return spellings
+
+
 def load_mana_costs(
     path: Path, names: set[str]
 ) -> dict[tuple[str | None, str], set[str]]:
     costs: dict[tuple[str | None, str], set[str]] = {}
+    spellings = group_name_spellings(names)
     for card in english_cards(path):
         faces = card.get("card_faces", [])
         mana_cost = card.get("mana_cost")
@@ -35,12 +43,13 @@ def load_mana_costs(
             (face["name"], face.get("mana_cost")) for face in faces
         ]
         arena_id = card.get("arena_id")
-        for name, cost in entries:
-            if name not in names or not isinstance(cost, str):
+        for printed_name, cost in entries:
+            if not isinstance(cost, str):
                 continue
-            costs.setdefault((None, name), set()).add(cost)
-            if arena_id is not None:
-                costs.setdefault((str(arena_id), name), set()).add(cost)
+            for name in spellings.get(printed_name.casefold(), ()):
+                costs.setdefault((None, name), set()).add(cost)
+                if arena_id is not None:
+                    costs.setdefault((str(arena_id), name), set()).add(cost)
     return costs
 
 
@@ -48,6 +57,7 @@ def load_arena_colors(
     path: Path, names: set[str]
 ) -> dict[tuple[str | None, str], set[str]]:
     colors: dict[tuple[str | None, str], set[str]] = {}
+    spellings = group_name_spellings(names)
     for card in english_cards(path):
         faces = card.get("card_faces", [])
         # Adventures expose the creature's colors at the top level. Double-
@@ -63,10 +73,11 @@ def load_arena_colors(
         card_names = {card["name"]}
         if faces:
             card_names.add(faces[0]["name"])
-        for name in card_names & names:
-            colors.setdefault((None, name), set()).add(color)
-            if card.get("arena_id") is not None:
-                colors.setdefault((str(card["arena_id"]), name), set()).add(color)
+        for printed_name in card_names:
+            for name in spellings.get(printed_name.casefold(), ()):
+                colors.setdefault((None, name), set()).add(color)
+                if card.get("arena_id") is not None:
+                    colors.setdefault((str(card["arena_id"]), name), set()).add(color)
     return colors
 
 

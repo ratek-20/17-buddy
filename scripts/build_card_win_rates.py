@@ -328,9 +328,9 @@ def find_card_columns(header: Sequence[str]) -> list[CardColumns]:
 
 
 def parse_count(value: str) -> int:
-    if not value or value == "0":
+    if not value or value in ("0", "0.0"):
         return 0
-    return int(value)
+    return int(value.removesuffix(".0"))
 
 
 def normalize_deck_colors(value: str) -> str | None:

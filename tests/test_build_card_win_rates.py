@@ -95,8 +95,8 @@ class CsvAggregationTests(unittest.TestCase):
             path = Path(temporary_directory) / "games.csv"
             path.write_text(
                 "draft_time,won,main_colors,opening_hand_Alpha,drawn_Alpha\n"
-                "2023-02-15,True,RG,1,1\n"
-                "2023-02-14,False,RG,0,1\n",
+                "2023-02-15,True,RG,1,1.0\n"
+                "2023-02-14,False,RG,0.0,1\n",
                 encoding="utf-8",
             )
             result = collect_stats_by_deck(path)

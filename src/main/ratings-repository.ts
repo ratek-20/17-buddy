@@ -1,5 +1,6 @@
 import blbCardRatings from '../../card-data/BLB.json';
 import dftCardRatings from '../../card-data/DFT.json';
+import dmuCardRatings from '../../card-data/DMU.json';
 import eclCardRatings from '../../card-data/ECL.json';
 import fraCardRatings from '../../card-data/FRA.json';
 import oneCardRatings from '../../card-data/ONE.json';
@@ -18,6 +19,7 @@ const COLOR_ORDER = 'WUBRG';
 const RATINGS_BY_SET: Record<string, CardRatingDataset> = {
   BLB: blbCardRatings,
   DFT: dftCardRatings,
+  DMU: dmuCardRatings,
   ECL: eclCardRatings,
   FRA: fraCardRatings,
   ONE: oneCardRatings,

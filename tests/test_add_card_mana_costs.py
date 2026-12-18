@@ -20,7 +20,7 @@ class ManaCostsTests(unittest.TestCase):
                 {"name": "Day", "colors": ["G"]},
                 {"name": "Night", "colors": ["R"]},
             ]},
-            {"name": "Monument", "lang": "en", "arena_id": 3,
+            {"name": "MONUMENT", "lang": "en", "arena_id": 3,
              "colors": [], "color_identity": ["R", "U", "W"]},
             {"name": "Dragon", "lang": "it", "colors": ["R"]},
             {"name": "Dragon", "lang": "en", "layout": "art_series", "colors": []},
@@ -64,7 +64,7 @@ class ManaCostsTests(unittest.TestCase):
 
     def test_loads_english_costs_including_front_faces_and_lands(self) -> None:
         records = [
-            {"name": "Rabbit Response", "lang": "en", "arena_id": 1, "mana_cost": "{2}{W}{W}"},
+            {"name": "Rabbit response", "lang": "en", "arena_id": 1, "mana_cost": "{2}{W}{W}"},
             {"name": "Rabbit Response", "lang": "it", "mana_cost": "{9}"},
             {"name": "Rabbit Response // Rabbit Response", "lang": "en", "layout": "art_series",
              "card_faces": [{"name": "Rabbit Response", "mana_cost": ""}]},

@@ -118,8 +118,8 @@ tracking, and card-data generation diagrams.
 ## Card data
 
 Runtime datasets live in `card-data/<SET>.json`. Raw inputs are intentionally
-excluded from Git. Embedded ratings currently cover BLB, DFT, ECL, FRA,
-Phyrexia: All Will Be One (ONE), and Tarkir: Dragonstorm (TDM).
+excluded from Git. Embedded ratings currently cover BLB, DFT, Dominaria United
+(DMU), ECL, FRA, Phyrexia: All Will Be One (ONE), and Tarkir: Dragonstorm (TDM).
 
 - `scripts/build_card_win_rates.py` processes official 17Lands public game-data
   CSV files into all-decks and deck-color ratings.
@@ -145,6 +145,9 @@ The embedded ratings and shared card-list metadata are adapted from
 17-buddy aggregates game records into GIH win rates for all decks and each
 primary-color combination, calculates grades, selects runtime fields, and maps
 cards to Arena IDs.
+
+The [DMU Premier Draft game dataset](https://data.17landscapes.com/analysis_data/game_data/game_data_public.DMU.PremierDraft.csv.gz)
+contains 947,395 games from drafts started August 30 through October 25, 2022.
 
 The FRA ratings use the
 [public Premier Draft game dataset](https://data.17landscapes.com/analysis_data/game_data/game_data_public.FRA.PremierDraft.csv.gz),

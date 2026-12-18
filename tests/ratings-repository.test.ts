@@ -28,6 +28,31 @@ describe('RatingsRepository', () => {
     });
   });
 
+  it('loads Dominaria United pack and deck ratings by Arena ID', () => {
+    const pack = new RatingsRepository().ratePack({
+      type: 'pack-received',
+      setCode: 'DMU',
+      packNumber: 1,
+      pickNumber: 2,
+      cardIds: [82159, 82314],
+      pickedCardIds: [82123],
+    });
+
+    expect(pack.cards).toMatchObject([
+      { name: 'Sheoldred, the Apocalypse', gihwr: 0.687, grade: 'A+' },
+      { name: 'Plains', grade: null, isLand: true },
+    ]);
+    expect(pack.availableDecks).toContain('WU');
+    expect(pack.pickedCards).toMatchObject([
+      {
+        name: 'Tolarian Geyser',
+        manaCost: '{2}{U}',
+        arenaColor: 'U',
+        deckRatings: { WU: { gihwr: 0.602, grade: 'B-' } },
+      },
+    ]);
+  });
+
   it('rates Phyrexia: All Will Be One packs and resolves returning Praetors', () => {
     const repository = new RatingsRepository();
     const pack = repository.ratePack({
